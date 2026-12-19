@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T03:06+00:00",
+ "updated_at": "2026-12-19T03:05+00:00",
  "papers": [
   {
    "type": "paper",
@@ -85,6 +85,28 @@
    "abstract_zh": "",
    "brands": [
     "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "OpenAlex",
+   "tag": "后跟 / 稳定性",
+   "title": "Ergonomic Design and Biomechanical Evaluation of Operating Room Footwear for Plantar Pressure Redistribution",
+   "date": "2026-12-17",
+   "authors": [
+    "Jiayang WANG",
+    "Yixi LU",
+    "Jingjing Li",
+    "Jin ZHOU"
+   ],
+   "venue": "International Conference on Advanced Materials and Systems (ICAMS)",
+   "abstract": "Operating room personnel are frequently exposed to prolonged standing and repeated walking, increasing the risk of foot discomfort and lower-extremity musculoskeletal disorders. This study developed and biomechanically evaluated a plantar pressure–oriented operating room footwear prototype (PRO) incorporating an ergonomic last, interdigital bar, metatarsal pad, arch support, heel-contouring structure, and wide-base double-rocker sole. Six healthy adults completed static standing and dynamic walking trials while barefoot and while wearing PRO and three commercial footwear models (Adidas, Crocs,",
+   "doi": "10.24264/icams-2026.iii.17",
+   "url": "https://doi.org/10.24264/icams-2026.iii.17",
+   "title_zh": "手术室专用鞋的人体工学设计和生物力学评估：足底压力再分布",
+   "abstract_zh": "手术室人员经常需要长时间站立和反复行走，这增加了足部不适和下肢肌肉骨骼疾病的风险。本研究开发了一种以足底压力为导向的手术室鞋履原型（PRO），并对其进行了生物力学评估。该原型结合了符合人体工程学的鞋楦、趾间撑条、跖骨垫、足弓支撑、贴合脚跟的结构以及宽底双弧形鞋底。 六名健康的成年人赤脚并穿着PRO和三种市售鞋款（Adidas、Crocs、",
+   "brands": [
+    "adidas"
    ]
   },
   {
@@ -207,28 +229,6 @@
    "url": "https://openalex.org/W7245099569",
    "title_zh": "碳板跑鞋与非碳板跑鞋的跑步经济性实地比较",
    "abstract_zh": "本研究的目的是评估与碳板跑鞋（CPS）相关的跑步经济性改善（通常在实验室环境中报告）是否适用于室内跑道的地面跑步。十二名训练有素的长跑运动员完成了重复测量方案，其中在两种鞋类条件下（CPS与 非CPS）在三个次最大强度（通气阈值的75%、85%和95%）下进行。在陆上跑步期间，使用便携式代谢分析仪（COSMED K5）测量氧消耗量（VO₂），并记录稳态值。",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "paper",
-   "source": "OpenAlex",
-   "tag": "AFT / 跑鞋技术",
-   "title": "Advanced Materials in Sports Footwear: A Review of Materials, Manufacturing Technologies, Performance, and Future Trends",
-   "date": "2026-11-28",
-   "authors": [
-    "Pritam Kumar Nayak",
-    "Prity Wangkheimayum",
-    "Priyarani Yengkokpam",
-    "Reena Sinku"
-   ],
-   "venue": "International Journal of Latest Technology in Engineering Management & Applied Science",
-   "abstract": "Sports footwear is a multi-layered material system in which midsole foams, outsole compounds, textile uppers, and stiffening elements interact to influence energy cost, cushioning, traction, comfort, and durability. This review evaluates peer-reviewed evidence published between 2014 and 2026 on footwear materials, manufacturing technologies, biomechanics, sport-specific design, and sustainability. A structured narrative review was conducted across five databases, supplemented by citation tracking and targeted journal searches. Thirty-seven sources were classified by strength of evidence. The f",
-   "doi": "10.51583/ijltemas.2026.151100043",
-   "url": "https://doi.org/10.51583/ijltemas.2026.151100043",
-   "title_zh": "运动鞋用先进材料：材料、制造技术、性能和未来趋势综述",
-   "abstract_zh": "运动鞋是一种多层材料系统，其中中底泡沫、外底复合材料、织物鞋面和加固元件相互作用，从而影响能量消耗、缓震性、抓地力、舒适性和耐用性。本综述评估了2014年至2026年间发表的关于鞋类材料、制造技术、生物力学、针对特定运动的设计以及可持续性的同行评审证据。 在五个数据库中进行了结构化综述，并辅以引用追踪和有针对性的期刊检索。根据证据强度对37个来源进行了分类。",
    "brands": [
     "综合/其他"
    ]
@@ -853,7 +853,7 @@
    "doi": "10.1111/jgs.70577",
    "url": "https://doi.org/10.1111/jgs.70577",
    "title_zh": "鞋履特性及其对老年人步态和平衡的影响：近期证据的系统综述",
-   "abstract_zh": "",
+   "abstract_zh": "背景：不合适的鞋履已被确定为老年人跌倒的一个可改变的风险因素。研究表明，某些鞋类特征会影响步态和平衡，从而增加跌倒的风险。然而，鞋履对步态和平衡控制的影响可能因研究方案而异。迄今为止，尚无重点关注这些关系的系统综述。 本研究旨在调查鞋类对老年人步态和平衡控制的影响，以及所采用的研究方案和研究结果。方法：使用PubMed、IEEE Xplore、Scopus、Web of Science和Clinical Trials进行系统性检索，以确定2017年至2024年间发表的相关研究。对关键词进行了系统检索，并手动提取了数据。共纳入了13项研究。 该综述综合了以下因素的影响的研究结果：",
    "brands": [
     "综合/其他"
    ]
@@ -916,8 +916,8 @@
    "abstract": "Running velocity is an important methodological factor in footwear research, given its potential influence on biomechanical parameters used to evaluate shoe-specific effects. Since most previous studies have assessed footwear effects at standardized running velocities, it remains unclear whether shoe-specific biomechanical response patterns differ when runners transition to individually selected faster outdoor running velocities. Therefore, this study examined whether footwear-related biomechanical responses were modified by running velocity. Twenty-two runners completed outdoor running trials at two running velocities in seven running shoes differing in cushioning and midsole bending stiffness. Four commonly used inertial measurement unit-derived biomechanical parameters were assessed to determine whether shoe-specific responses differed between the two velocity conditions. Across all p",
    "doi": "10.3390/bioengineering13070751",
    "url": "https://doi.org/10.3390/bioengineering13070751",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "跑步速度作为鞋类测试中的方法学因素：固定条件与自选条件",
+   "abstract_zh": "鉴于跑步速度可能对用于评估鞋履特异性效应的生物力学参数产生影响，因此跑步速度是鞋履研究中的一个重要方法学因素。由于大多数既往研究都是在标准化跑步速度下评估鞋类影响，因此当跑步者过渡到个体选择的更快户外跑步速度时，特定鞋类的生物力学反应模式是否会有所不同仍不清楚。 因此，本研究旨在探讨跑步速度是否会改变与鞋履相关的生物力学反应。22名跑者穿着7双缓震性能和中底弯曲刚度各不相同的跑鞋，以两种跑步速度完成了户外跑步试验。 评估了四个常用惯性测量单元衍生生物力学参数，以确定两种速度条件下的鞋履特异性反应是否存在差异。",
    "brands": [
     "综合/其他"
    ]
@@ -938,8 +938,8 @@
    "abstract": "(1) Background: Changes in midsole hardness may affect lower-limb impact loading during forefoot strike (FFS) running in children, yet the biomechanical basis for discriminating elevated VALR-related loading remains unclear. (2) Methods: Fourteen school-aged boys performed FFS running tests in experimental shoes with four midsole hardness levels (37, 42, 47, and 52 Shore C). Lower-limb kinematics and surface electromyography (sEMG) data were collected during the dominant leg stance phase. After preprocessing, VALR was calculated from 336 valid trials, and 28 stance-phase biomechanical features were extracted, yielding a final machine-learning dataset of 324 trials after excluding incomplete feature data. VALR was used to compare loading changes and define trial-level elevated-loading labels based on the median VALR value. Classification models were evaluated under participant-level Group",
    "doi": "10.3390/s26123942",
    "url": "https://doi.org/10.3390/s26123942",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "使用传感器衍生生物力学特征的可解释机器学习，对学龄期男孩在不同中底硬度条件下的VALR相关负荷升高进行分类",
+   "abstract_zh": "(1) 背景：中底硬度的变化可能会影响儿童前足着地（FFS）跑步时的下肢冲击负荷，但区分与VALR相关的负荷升高的生物力学基础仍不清楚。(2) 方法：14名学龄期男孩穿着具有四种中底硬度（37、42、47和52 Shore C）的实验鞋进行了FFS跑步测试。 在优势腿的站立期收集了下肢运动学和表面肌电图（sEMG）数据。经过预处理后，从336次有效试验中计算出VALR，并提取了28个支撑期生物力学特征，在剔除不完整特征数据后，得到包含324次试验的最终机器学习数据集。 VALR 用于比较负荷变化，并根据 VALR 中位数来确定试验水平的负荷升高标签。分类模型在参与者层面的组别下进行了评估，",
    "brands": [
     "综合/其他"
    ]
@@ -981,8 +981,8 @@
    "abstract": "PurposeThe aim of this study was to investigate the running economy and biomechanics of runners wearing Advanced Footwear Technology (AFT) spiked shoes (spikes) and AFT shoes relative to traditional spikes.Methods17 (7 female & 10 male) competitive distance runners completed two sessions of eight (four shoes × two replicates), five-minute trials at 15 km*hr-1 (females) or 17 km*hr-1 (males) wearing Nike ZoomX Dragonfly (NDF) and On Cloudspike 10,000 m (OCS) AFT spikes, Nike Vaporfly Next % 2 (NVN) AFT shoes, and Nike Zoom Victory 3 (NZV) traditional spikes. We measured metabolic rates and ground reaction forces and compared average running economy (W*kg-1) and biomechanical variables from four trials per shoe per runner.ResultsWhen runners wore NDF and OCS AFT spikes and NVN AFT shoes, running economy improved by 2.1%, 2.3%, and 1.9%, respectively, compared to NZV traditional spikes (p C",
    "doi": "10.1007/s00421-026-06257-y",
    "url": "https://doi.org/10.1007/s00421-026-06257-y",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "穿着采用先进鞋类技术的钉鞋的竞技性长跑运动员的跑步经济性和生物力学",
+   "abstract_zh": "目的本研究旨在探究穿着采用先进鞋类技术（AFT）的钉鞋（钉鞋）和AFT鞋的跑者的跑步经济性和生物力学，并将其与传统钉鞋进行比较。方法17名（7名女性和10名男性）竞技性长跑运动员完成了两轮测试，每轮包括八次（四种鞋款 × 两次重复）为时五分钟的测试，测试速度为15 km*hr-1（女性）或17 km*hr-1（男性），所穿鞋款为Nike ZoomX Dragonfly（NDF）和On Cloudspike 10。 000 m（OCS）AFT钉鞋、Nike Vaporfly Next % 2（NVN）AFT跑鞋和Nike Zoom Victory 3（NZV）传统钉鞋。 我们测量了代谢率和地面对力，并比较了每位跑者每双鞋子在四次试验中的平均跑步经济性（W*kg-1）和生物力学变量。结果：与NZV传统钉鞋相比，当跑者穿着NDF和OCS AFT钉鞋以及NVN AFT跑鞋时，跑步经济性分别提高了2.1%、2.3%和1.9%（p C",
    "brands": [
     "Nike"
    ]
@@ -1003,8 +1003,8 @@
    "abstract": "Advances in running footwear technology, particularly carbon-fibre plates and highly resilient midsole foams, have been proposed to enhance running economy and performance. However, evidence remains heterogeneous and context-dependent.PurposeThis systematic review synthesised empirical evidence on the biomechanical, physiological, and performance effects of emerging footwear technologies. A PRISMA-guided search identified 14 experimental studies examining footwear effects on running economy, biomechanics, and physiological responses. Methodological quality and risk of bias were assessed using a modified approach based on the Cochrane Risk of Bias framework, adapted to accommodate the diversity of study designs included in this review, including randomized, non-randomized, and biomechanical simulation studies. Fourteen studies were included. Carbon-fibre plate shoes with resilient midsole",
    "doi": "10.1186/s13102-026-01721-w",
    "url": "https://doi.org/10.1186/s13102-026-01721-w",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "新兴运动鞋技术及其对跑步经济性、生物力学和运动表现的影响：系统综述",
+   "abstract_zh": "跑步鞋技术的进步，特别是碳纤维板和高回弹中底泡沫的出现，被认为可以提高跑步经济性和表现。然而，证据仍然存在差异，且取决于具体情况。目的：本系统综述综合了有关新兴跑鞋技术在生物力学、生理和运动表现方面影响的实证证据。 一项遵循PRISMA指南的检索确定了14项实验性研究，这些研究探讨了鞋类对跑步经济性、生物力学和生理反应的影响。采用基于Cochrane偏倚风险框架的改良方法评估了方法学质量和偏倚风险，该方法经过调整，以适应本综述中纳入的各种研究设计，包括随机研究、非随机研究和生物力学模拟研究。 纳入了14项研究。带弹性中底的碳纤维板跑鞋",
    "brands": [
     "综合/其他"
    ]
@@ -1225,7 +1225,7 @@
    "abstract": "",
    "doi": "10.1007/s00421-026-06190-0",
    "url": "https://doi.org/10.1007/s00421-026-06190-0",
-   "title_zh": "",
+   "title_zh": "即使存在跖屈疲劳，穿着采用先进鞋类技术的鞋子跑步仍具有经济效益",
    "abstract_zh": "",
    "brands": [
     "综合/其他"
@@ -1247,8 +1247,8 @@
    "abstract": "PurposeThe mechanisms behind improvements in running economy (RE) from shoes with supercritical foams (SCF) compared with a traditional midsole material (ethylene vinyl acetate [EVA]) remain only partially understood. This study aimed to evaluate the effect of midsole compliance and midsole resilience of different foams on RE, and spatiotemporal and perception outcomes.MethodsTo separate the effects of midsole compliance and midsole resilience, we compared 3 shoe conditions: EVA40, EVA35, and SCF35, where the number reflects the Asker C hardness, in 17 female runners in a randomized crossover experimental design.ResultsRE was similar between EVA40 (14.05 [1.25] W/kg) and EVA35 (14.02 [1.29] W/kg). RE in SCF35 (13.74 [1.22] W/kg) was better than in EVA40 (2.21%) and EVA35 (1.99%). Contact time was longer and step frequency was higher in SCF35, but these differences were small in magnitude",
    "doi": "10.1123/ijspp.2025-0475",
    "url": "https://doi.org/10.1123/ijspp.2025-0475",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "跑鞋中底特性对跑步能量消耗的影响：对中底刚度和回弹特性的洞察",
+   "abstract_zh": "目的与采用传统中底材料（乙烯-乙酸乙烯酯[EVA]）的跑鞋相比，采用超临界泡沫（SCF）的跑鞋在跑步经济性（RE）方面的改善机制仍未得到完全的了解。 本研究旨在评估不同泡沫材料的中底柔度和中底弹性对跑步经济性（RE）以及时空和感知结果的影响。方法为了区分中底柔度和中底弹性的影响，我们在随机交叉实验设计中，对17名女性跑者进行了3种鞋款的比较：EVA40、EVA35和SCF35，其中数字代表Asker C硬度。结果EVA40（14.05 [1.25 ] W/kg）和EVA35（14.02 [1.29] W/kg）。 SCF35中的RE（13.74 [1.22] W/kg）优于EVA40（2.21%）和EVA35（1.99%）。SCF35的接触时间更长，步频更高，但这些差异的幅度很小。",
    "brands": [
     "综合/其他"
    ]
@@ -1302,12 +1302,77 @@
   {
    "type": "news",
    "source": "Believe in the Run",
+   "title": "Here's what Veloci has improved on its Ascent II (and what it hasn't)",
+   "url": "https://believeintherun.com/shoe-reviews/veloci-ascent-ii-review/",
+   "date": "2026-12-18",
+   "abstract": "The post Here's what Veloci has improved on its Ascent II (and what it hasn't) appeared first on Believe in the Run.",
+   "title_zh": "以下是Veloci对Ascent II的改进之处（以及未改进之处）",
+   "abstract_zh": "这篇文章《Veloci在Ascent II上做了哪些改进（以及哪些没有改进）》最初发表在Believe in the Run上。",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Runner's World",
+   "title": "We Love to Train and Race in These 8 Adidas Running Shoes",
+   "url": "https://www.runnersworld.com/gear/a22170339/best-adidas-shoes/",
+   "date": "2026-12-18",
+   "abstract": "The brand known for giving you a Boost has supportive cushioning that delivers high-rebound rides.",
+   "title_zh": "我们喜欢穿着这8款阿迪达斯跑鞋进行训练和比赛",
+   "abstract_zh": "这个以Boost技术闻名的品牌，其鞋款采用支撑性缓震设计，带来高回弹的跑步体验。",
+   "brands": [
+    "adidas"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "钛媒体",
+   "title": "安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
+   "url": "https://www.tmtpost.com/8245914.html",
+   "date": "2026-12-18",
+   "abstract": "雅诗兰黛集团与上海市皮肤病医院联合创新实验室正式揭牌；THE NORTH FACE「新年开新路：北面羊年探索系列」活动于上海启幕。",
+   "title_zh": "安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
+   "abstract_zh": "雅诗兰黛集团与上海市皮肤病医院联合创新实验室正式揭牌；THE NORTH FACE「新年开新路：北面羊年探索系列」活动于上海启幕。",
+   "brands": [
+    "安踏"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "中新网体育",
+   "title": "广西北海泳池伉俪携手逐梦残运 碧波书写自强人生",
+   "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751315.shtml",
+   "date": "2026-12-18",
+   "abstract": "中新网北海12月18日电(翟李强 张广权)12月18日，广西第十一届残疾人运动会暨第六届特殊奥林匹克运动会在北海落幕，游泳赛场上，本土选手赵坤勋与妻子张欢这对泳池伉俪双双摘金夺银。",
+   "title_zh": "广西北海泳池伉俪携手逐梦残运 碧波书写自强人生",
+   "abstract_zh": "中新网北海12月18日电(翟李强 张广权)12月18日，广西第十一届残疾人运动会暨第六届特殊奥林匹克运动会在北海落幕，游泳赛场上，本土选手赵坤勋与妻子张欢这对泳池伉俪双双摘金夺银。",
+   "brands": [
+    "匹克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · supercritical foam midsole",
+   "title": "The Diadora Nucleo 3 Doesn’t Need Supercritical Foam and Neither Do You - Slowtwitch News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFllbFFBNC1Od3RUWjV5aWZUbVNSTmJMTEpOTkdOSndHVnVKSS12VzFJb3dWYWtXS2liQW9td2lEMnh6Y0xQcjZSdFFJQWpxQU04d3NnaW10Q2pEcFFvN3NCbU5pNHZDVnRIVXBKVGRQVW5ZOGxIQU5HOEt3azNQQ1JxdUU0aXBacWliSlg2N1l6aVgxZ3BDZlFKa2NGVWNmNDhBMA?oc=5",
+   "date": "2026-12-18",
+   "abstract": "The Diadora Nucleo 3 Doesn’t Need Supercritical Foam and Neither Do You&nbsp;&nbsp;Slowtwitch News",
+   "title_zh": "Diadora Nucleo 3不需要超临界泡沫，您也不需要——Slowtwitch新闻",
+   "abstract_zh": "Diadora Nucleo 3不需要超临界泡沫，您也不需要  Slowtwitch新闻",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Believe in the Run",
    "title": "The Run Culture Dispatch: Best of 2026 Edition",
    "url": "https://believeintherun.com/articles/run-culture-dispatch-best-2026-edition",
    "date": "2026-12-17",
    "abstract": "The post The Run Culture Dispatch: Best of 2026 Edition appeared first on Believe in the Run.",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "跑步文化通讯：2026 年精选版",
+   "abstract_zh": "这篇文章《跑步文化通讯：2026年精选版》最初发表在Believe in the Run上。",
    "brands": [
     "综合/其他"
    ]
@@ -1319,8 +1384,8 @@
    "url": "https://believeintherun.com/shoe-reviews/diadora-nucleo-3-vs-diadora-corsa/",
    "date": "2026-12-17",
    "abstract": "The post Here's how to pick a Diadora daily trainer appeared first on Believe in the Run.",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "以下是如何挑选迪亚多拉日常训练鞋的方法",
+   "abstract_zh": "这篇文章《如何选择一双适合日常训练的迪亚多拉跑鞋》最初发表在Believe in the Run上。",
    "brands": [
     "综合/其他"
    ]
@@ -1332,10 +1397,23 @@
    "url": "https://www.runnersworld.com/beginner/g45653268/best-running-shoes-for-beginners/",
    "date": "2026-12-17",
    "abstract": "We share our top picks for every kind of runner, from lightweight to max-cushioned and everything in between.",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "让初学者爱上跑步的7款顶级跑鞋",
+   "abstract_zh": "我们分享适合各种跑步者的精选产品，从轻质到最大缓震，以及介于两者之间的所有产品。",
    "brands": [
     "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技 - 微博",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ncmpJZTRiazF3OENKOUJZQW4wamJseDFZbDR1dG8yaTNrQjFsZGt5UzFaV1o2WUI2LW5XV0tndC1WdVppdWlURUx0aEU3VEpXOTNyWDB3?oc=5",
+   "date": "2026-12-17",
+   "abstract": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技&nbsp;&nbsp;微博",
+   "title_zh": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技 - 微博",
+   "abstract_zh": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技&nbsp;&nbsp;微博",
+   "brands": [
+    "鸿星尔克"
    ]
   },
   {
@@ -1358,8 +1436,8 @@
    "url": "https://believeintherun.com/gear-reviews/suunto-race-3s-review/",
    "date": "2026-12-16",
    "abstract": "The post This mountain-ready watch proves that Suunto is back on top appeared first on Believe in the Run.",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "这款适合登山的腕表证明了 Suunto 再次登顶",
+   "abstract_zh": "这篇文章《这款适合登山的腕表证明了 Suunto 再次登顶》最初发表在 Believe in the Run 上。",
    "brands": [
     "综合/其他"
    ]
@@ -1371,8 +1449,8 @@
    "url": "https://believeintherun.com/shoe-reviews/craft-kype-gravel-review/",
    "date": "2026-12-16",
    "abstract": "The post We just set a half marathon PR in this Craft gravel shoe appeared first on Believe in the Run.",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "我们刚刚穿着这款Craft砾石路跑鞋创下了半程马拉松个人纪录",
+   "abstract_zh": "这篇题为《我们穿着这款Craft越野跑鞋刚刚创下半程马拉松个人纪录》的文章最初发表在Believe in the Run上。",
    "brands": [
     "综合/其他"
    ]
@@ -1384,8 +1462,8 @@
    "url": "https://www.runnersworld.com/gear/a74712790/most-popular-running-shoes-strava/",
    "date": "2026-12-16",
    "abstract": "These trainers topped Strava’s global rankings this year, with Adidas landing in the top three for the first time.",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "Strava的2.5亿用户有3款最喜爱的跑鞋——缓震是关键",
+   "abstract_zh": "今年，这些运动鞋品牌在Strava的全球排名中名列前茅，其中阿迪达斯首次跻身前三名。",
    "brands": [
     "adidas"
    ]
@@ -1410,8 +1488,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yYjZVOTJtaXJmYUU0WHlCeE50eTV2YlA4NzE4amFfVTNJLXMwbjRWYVFHVTIwWlBKdDNHbjdHeFgtRlNudERSMWdQYkU1aFFHUzM4YURsMmphUW44MzdLYXRxRDNPandTS2VrSGdPV2hLUEtFdXc?oc=5",
    "date": "2026-12-15",
    "abstract": "Release date calendar for running shoes – 2026&nbsp;&nbsp;Solereview",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "跑鞋发售日历 – 2026年 - Solereview",
+   "abstract_zh": "跑鞋发售日历 – 2026  Solereview",
    "brands": [
     "综合/其他"
    ]
@@ -1444,19 +1522,6 @@
   },
   {
    "type": "news",
-   "source": "Google News · 运动品牌 美通社 发布",
-   "title": "新浪网· - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qVHhZWng3d3JVdXpFRy1HVklNQmRJdlhvWjEzMHR6cXc3elFOSERBaWZiUHo5d1JjREM1QXF4aXFKWjZGOXNiNWVTNDQ3S0pZYnhBZzJaOTNjXzdsWldUMG5BQQ?oc=5",
-   "date": "2026-12-15",
-   "abstract": "新浪网·&nbsp;&nbsp;手机新浪网",
-   "title_zh": "新浪网· - 手机新浪网",
-   "abstract_zh": "新浪网·&nbsp;&nbsp;手机新浪网",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Believe in the Run",
    "title": "Salomon S/LAB SLR Max| Full Review",
    "url": "https://believeintherun.com/videos/salomon-s-lab-slr-max-full-review/",
@@ -1477,19 +1542,6 @@
    "abstract": "The post The Salomon S/Lab SLR Max is the moon shoe we always wanted appeared first on Believe in the Run.",
    "title_zh": "Salomon S/Lab SLR Max是我们一直想要的月球鞋",
    "abstract_zh": "这篇文章《Salomon S/Lab SLR Max是我们一直想要的月球鞋》最初发表在Believe in the Run上。",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Runner's World",
-   "title": "The 10 Best Running Shoes for Wide Feet and Big Toes",
-   "url": "https://www.runnersworld.com/gear/g39135738/best-wide-toebox-running-shoes/",
-   "date": "2026-12-14",
-   "abstract": "Don’t subject yourself to cramped feet—these running shoes are the comfiest and roomiest.",
-   "title_zh": "适合宽脚和大脚趾的10款最佳跑鞋",
-   "abstract_zh": "别让双脚受挤压——这款跑鞋最舒适、最宽敞。",
    "brands": [
     "综合/其他"
    ]
@@ -1522,6 +1574,19 @@
   },
   {
    "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "#鸿星尔克重新定义零重力跑鞋# 抬头撞见@于适Yosh 的一整栋痛楼，站了十分钟没动！ ​ - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dWNZVmtnZU0yRDR2bmpVSnY1SDdnXzlQeWw5a3ZSRnNvWW51MzBTMWplWFpZUXp4Tkl1LVJKUUhKbEpma2w3VHNsZlVYYWlPMUVvOG1NdlVjcHREdU1fZEp1TQ?oc=5",
+   "date": "2026-12-14",
+   "abstract": "#鸿星尔克重新定义零重力跑鞋# 抬头撞见@于适Yosh 的一整栋痛楼，站了十分钟没动！ ​&nbsp;&nbsp;手机新浪网",
+   "title_zh": "#鸿星尔克重新定义零重力跑鞋# 抬头撞见@于适Yosh 的一整栋痛楼，站了十分钟没动！ ​ - 手机新浪网",
+   "abstract_zh": "#鸿星尔克重新定义零重力跑鞋# 抬头撞见@于适Yosh 的一整栋痛楼，站了十分钟没动！ ​&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
    "source": "Google News · 运动品牌 财报",
    "title": "Sports Direct母公司弗雷泽斯披露财报，全年利润目标超6亿英镑 - 手机网易网",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSWN6OHRfYm9RRVpuS0cwcTZXWVlxWkpNME9OczJwanNfSXphMWpSMEhITzZRV1FvTmVXZWNIY25FVDVNQ0RKVloxeUpIYlhtT29zMmlfLXRIVERnRFlzVWNn?oc=5",
@@ -1544,6 +1609,19 @@
    "abstract_zh": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频)&nbsp;&nbsp;新浪新闻",
    "brands": [
     "安踏"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "鸿星尔克官方微博 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93UkFtS2NGWVN0ZHFSYlRUZDJzYkxaczZ2RDRvRUtnV21VTVRqSnRVRkFPRFUyQ2dTQ05JcFBQLTNwc1p6dmc0ZjNrSldKbnpzeGJqMkNIX00zWkdya2Qyd3FBYw?oc=5",
+   "date": "2026-12-12",
+   "abstract": "鸿星尔克官方微博&nbsp;&nbsp;手机新浪网",
+   "title_zh": "鸿星尔克官方微博 - 手机新浪网",
+   "abstract_zh": "鸿星尔克官方微博&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "鸿星尔克"
    ]
   },
   {
@@ -1600,26 +1678,13 @@
   },
   {
    "type": "news",
-   "source": "Believe in the Run",
-   "title": "The Adidas Adizero Evo SL 2 is still excellent... just different",
-   "url": "https://believeintherun.com/shoe-reviews/adidas-adizero-evo-sl-2-review/",
-   "date": "2026-12-11",
-   "abstract": "The post The Adidas Adizero Evo SL 2 is still excellent... just different appeared first on Believe in the Run.",
-   "title_zh": "阿迪达斯Adizero Evo SL 2仍然很出色……只是有所不同",
-   "abstract_zh": "这篇文章《Adidas Adizero Evo SL 2仍然很出色……只是有所不同》最初发表在Believe in the Run上。",
-   "brands": [
-    "adidas"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Google News · supercritical foam midsole",
    "title": "Running shoe foams explained: PEBA, A-TPU, TPEE, TPU and EVA in plain English - Alastair Running",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xQVlTYkFlb1RibE1DTkdUMzdQSkFmWFlPMERRRDU1VHMxMHdvU3lFZ2VjYm9aOWNPRWZlLVdMdHJiQW1oUEw2djlvVHlST293ai1DOVRvc3E5ZXA3Nm11MFJ0cTgzeG1qTDFWQTB3?oc=5",
    "date": "2026-12-11",
    "abstract": "Running shoe foams explained: PEBA, A-TPU, TPEE, TPU and EVA in plain English&nbsp;&nbsp;Alastair Running",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "跑鞋泡沫材料详解：用通俗易懂的语言介绍PEBA、A-TPU、TPEE、TPU和EVA - Alastair Running",
+   "abstract_zh": "跑鞋泡沫材料详解：用通俗易懂的语言介绍PEBA、A-TPU、TPEE、TPU和EVA  Alastair Running",
    "brands": [
     "综合/其他"
    ]
@@ -1646,6 +1711,32 @@
    "abstract": "重力归零，跑向新程｜鸿星尔克“零重力”跑鞋全球首发，开启超感缓震新时代&nbsp;&nbsp;半月谈",
    "title_zh": "重力归零，跑向新程｜鸿星尔克“零重力”跑鞋全球首发，开启超感缓震新时代 - 半月谈",
    "abstract_zh": "重力归零，跑向新程｜鸿星尔克“零重力”跑鞋全球首发，开启超感缓震新时代&nbsp;&nbsp;半月谈",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "竞速尽头，缓震登场 - 微博",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlkyVnlXOEtfSzRZWHljWlJCUV9vTm16aG5vOE1BUzJkdjdFV29kY3ZFZ245RVRHeUVoZWJLQWF1R3RveFBHeFgxVkRaakprd0NkMWN5bTRaSTlUbXJPOXpESVRJU3RXemUwT29WUXdEdlhQRWl1a19vWGt6czc0TXZXZ0E?oc=5",
+   "date": "2026-12-10",
+   "abstract": "竞速尽头，缓震登场&nbsp;&nbsp;微博",
+   "title_zh": "竞速尽头，缓震登场 - 微博",
+   "abstract_zh": "竞速尽头，缓震登场&nbsp;&nbsp;微博",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​ - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jLWJ3NHRqcmVOR1pnZUlRZWpaU0hVc3JPY19HYzVaS3FrUW94QVhsRWtybEVsaDd5ODBibzJuNEVsQ3hUXzdwSE4wLTNNWUNUYjB0WEkwLXV5RlVEeTFGYnNVUQ?oc=5",
+   "date": "2026-12-10",
+   "abstract": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​&nbsp;&nbsp;手机新浪网",
+   "title_zh": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​ - 手机新浪网",
+   "abstract_zh": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​&nbsp;&nbsp;手机新浪网",
    "brands": [
     "鸿星尔克"
    ]
@@ -1718,6 +1809,84 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "跑鞋不必只为成绩，鸿星尔克这双零重力把专业科技做进了日常|鸿星尔克|零重力|跑鞋|硅改性材料_新浪新闻 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UOEtoRHNVRmtaekluUWREcEN6RHNTUi1iWjJzZDc0czRiYUk1S3o3YlBMTVJaOFRsM21BZUs1MzVKNGNkSFpXR1NyYklqeW5aODZFV3A0WHJvSzhWT2NUaGw3SQ?oc=5",
+   "date": "2026-12-08",
+   "abstract": "跑鞋不必只为成绩，鸿星尔克这双零重力把专业科技做进了日常|鸿星尔克|零重力|跑鞋|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "跑鞋不必只为成绩，鸿星尔克这双零重力把专业科技做进了日常|鸿星尔克|零重力|跑鞋|硅改性材料_新浪新闻 - 手机新浪网",
+   "abstract_zh": "跑鞋不必只为成绩，鸿星尔克这双零重力把专业科技做进了日常|鸿星尔克|零重力|跑鞋|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82cHpZb1pRNlFobWdJTUJoRmNlc3JaTlVpSHlOLXpGUVJOQU1Bb3NxWE5wUnVqR193VEtVdk5WaU1udUFFUnluNjk5RWw0OGFjcFo2eHJ0WVpaRUlnSE9lSjgtVQ?oc=5",
+   "date": "2026-12-08",
+   "abstract": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻 - 手机新浪网",
+   "abstract_zh": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yNktIdVhKbUFtNWhZRXpMZDl6Q1I3ZG92Q3dSRWpHU2hpeHVPWDNWNEQxdXYybV9iV0h6eEJJTGdMdjBTMF94THRMTWRIUmUtdEc4NTF2cnRpb1RvSTBnSUs4Zw?oc=5",
+   "date": "2026-12-08",
+   "abstract": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻 - 手机新浪网",
+   "abstract_zh": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "新浪新闻热榜 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xQnlWaWdma2V4MFB1SjhIZFdNM2VRWXc0V0M5U0ZlSTJ4NGdTOV9tM3JCTUt2U1R3Q3Y2eHhNdEkzZi1OMnBJaWVraUx1eXl5N1l6RUdob2VJVHV4TEI3ZE9lTQ?oc=5",
+   "date": "2026-12-08",
+   "abstract": "新浪新闻热榜&nbsp;&nbsp;手机新浪网",
+   "title_zh": "新浪新闻热榜 - 手机新浪网",
+   "abstract_zh": "新浪新闻热榜&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6NDZLWm1tS2pOXzdIeHNYY3J2aHFJRlFzMFRhU2d5VllabDlCZVNkbnRReHFVQ25LeEJIcDJ3OHdVekhGanJpb2F0cTZFY2RqUXlNT2hLZTduOFlxUTd2ZTJZYw?oc=5",
+   "date": "2026-12-08",
+   "abstract": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻 - 手机新浪网",
+   "abstract_zh": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "跑两公里膝盖就酸？这双两百多的跑鞋，只想让你跑完腿不沉。|鸿星尔克|零重力跑鞋|零重力硅改性材料_新浪新闻 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VMktHckFOSUF2M1pfc3phWUF0cU5UcW5XVEtGYmQzSlA1U3dIYWxTTm9jdW5FZXIzODYtV3l6Wnh3dURtSlpJTEZIeUw2N1lzTmhpOW9FU09UbTVrN1hhNy1nYw?oc=5",
+   "date": "2026-12-08",
+   "abstract": "跑两公里膝盖就酸？这双两百多的跑鞋，只想让你跑完腿不沉。|鸿星尔克|零重力跑鞋|零重力硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "跑两公里膝盖就酸？这双两百多的跑鞋，只想让你跑完腿不沉。|鸿星尔克|零重力跑鞋|零重力硅改性材料_新浪新闻 - 手机新浪网",
+   "abstract_zh": "跑两公里膝盖就酸？这双两百多的跑鞋，只想让你跑完腿不沉。|鸿星尔克|零重力跑鞋|零重力硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
    "title": "从黄飞鸿到零重力跑鞋，李连杰说松弛是懂得适时给自己减减重|鸿星尔克|李连杰|跑鞋|零重力_新浪新闻 - 手机新浪网",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mSFpvU21kUGNMM1ItSHo2LTFyWDVMdmswTzIwME1XR3dBU2REd0VSelp1UkxtT1cyWlRHampzNzZlOXpoc2cwdUJna0Nya04wUEZ1bXhkWUFoSTlFbUVZaDR4SQ?oc=5",
    "date": "2026-12-08",
@@ -1731,12 +1900,12 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "睡前刷到于适的零重力，连梦都变得轻盈了一些|鸿星尔克|于适|零重力缓震跑鞋 - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfZFYwczcwTDdTbENSZnlRbHpUYlBlclIyU3lLdGUyMnRZSW5qZjFRRk85eFR6a2pTYndZbkhmUFVWU1J5R3Fob2tROXpsUFJLSVBtYjVLODd2ejFLLW1zTEdGWQ?oc=5",
+   "title": "通勤鞋难凑齐舒服耐造？我靠这双跑鞋走了小一万步|鸿星尔克|零重力|NULLTRON|通勤鞋_新浪新闻 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WdXlkbm96Uld5ZjNZZzZQSkhQQXZhd2E4REs2bzU5VkVld2dINGk1VmY0VG9aeG1nRkZDRHM2QmVmUDlVRkh0ejVNc2I5Tk9iVGZGOW9PN0s5WGdMOEdLSzJaUQ?oc=5",
    "date": "2026-12-08",
-   "abstract": "睡前刷到于适的零重力，连梦都变得轻盈了一些|鸿星尔克|于适|零重力缓震跑鞋&nbsp;&nbsp;手机新浪网",
-   "title_zh": "睡前刷到于适的零重力，连梦都变得轻盈了一些|鸿星尔克|于适|零重力缓震跑鞋 - 手机新浪网",
-   "abstract_zh": "睡前刷到于适的零重力，连梦都变得轻盈了一些|鸿星尔克|于适|零重力缓震跑鞋&nbsp;&nbsp;手机新浪网",
+   "abstract": "通勤鞋难凑齐舒服耐造？我靠这双跑鞋走了小一万步|鸿星尔克|零重力|NULLTRON|通勤鞋_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "通勤鞋难凑齐舒服耐造？我靠这双跑鞋走了小一万步|鸿星尔克|零重力|NULLTRON|通勤鞋_新浪新闻 - 手机新浪网",
+   "abstract_zh": "通勤鞋难凑齐舒服耐造？我靠这双跑鞋走了小一万步|鸿星尔克|零重力|NULLTRON|通勤鞋_新浪新闻&nbsp;&nbsp;手机新浪网",
    "brands": [
     "鸿星尔克"
    ]
@@ -1748,21 +1917,8 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZT3hKRUh3d19JbkYtaS02UTdoa2dNNUNmLWItSXh1TXRyTm15NFVvaURYSkRiQjd3Q3NQRDhvX2dPeVgxOVFhNVhlakF1Vk1XMGpSTlJOSWx5VDB3aEJ5MQ?oc=5",
    "date": "2026-12-07",
    "abstract": "10 Best Dad Shoes to Make You King of the Cookout&nbsp;&nbsp;Man of Many",
-   "title_zh": "",
-   "abstract_zh": "",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 中乔体育 跑鞋",
-   "title": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​ - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHTkJmNmtlcmpITE93cVVxRV9RbzFVYy1NZnFnU183X2wzcnBNbXJVSU1yTk9SSzFfTkRaSmoxSTBUalI4ZmpmR0lLdXgtRjh5cVlTTnJBMzUwMWpRZk9oNG01dw?oc=5",
-   "date": "2026-12-07",
-   "abstract": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​&nbsp;&nbsp;手机新浪网",
-   "title_zh": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​ - 手机新浪网",
-   "abstract_zh": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​&nbsp;&nbsp;手机新浪网",
+   "title_zh": "10款最棒的爸爸鞋，让你成为烧烤派对的焦点——Man of Many",
+   "abstract_zh": "10款最佳老爹鞋，助您成为烧烤派对的焦点  Man of Many",
    "brands": [
     "综合/其他"
    ]
@@ -1835,12 +1991,12 @@
   {
    "type": "news",
    "source": "Google News · 碳板 跑鞋",
-   "title": "跳远冲成绩选鞋：前掌回弹与落地稳定对照 - 凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhSWl0QmpGQmJKdWl1WDI3MEhBVEo2NlZkYWs4T1B6aUJMeVBGek53VUpzZllUZ18tRmFKaUJuZnpYb1Z4VlRYa0wzcmVfTTA?oc=5",
+   "title": "体考备考季，一份可对照的场地跑鞋选购思路 - 凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9heXEzLTRicnlkUV8zODJDSjdhVzRhRU9yMFdZY0xhTmlNaTJnVFY0bXhJYS1mcUlOYTRTTlgyOWlKMTBKc0lTMGllVVBaLVk?oc=5",
    "date": "2026-12-03",
-   "abstract": "跳远冲成绩选鞋：前掌回弹与落地稳定对照&nbsp;&nbsp;凤凰网",
-   "title_zh": "跳远冲成绩选鞋：前掌回弹与落地稳定对照 - 凤凰网",
-   "abstract_zh": "跳远冲成绩选鞋：前掌回弹与落地稳定对照&nbsp;&nbsp;凤凰网",
+   "abstract": "体考备考季，一份可对照的场地跑鞋选购思路&nbsp;&nbsp;凤凰网",
+   "title_zh": "体考备考季，一份可对照的场地跑鞋选购思路 - 凤凰网",
+   "abstract_zh": "体考备考季，一份可对照的场地跑鞋选购思路&nbsp;&nbsp;凤凰网",
    "brands": [
     "综合/其他"
    ]
@@ -1852,8 +2008,8 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZOGloZzMyQ3cxU1Q2Ni1mcnZwdUQzR0pkOERuNl9UZ01jSElzSXN2cDJETDByZkRLSEZUNGwwXzJjbXNuOU5DT1pzNGxjQ28yV3hOVkFyVU5welNHLXJjbVpuYUF2VE1VNUE?oc=5",
    "date": "2026-12-02",
    "abstract": "Nike Apex Hands-On: Our Breakdown of Nike’s First Hypershoe&nbsp;&nbsp;Marathon Handbook",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "Nike Apex实测：我们对耐克首款Hypershoe的剖析 - 马拉松手册",
+   "abstract_zh": "Nike Apex实测：我们对耐克首款Hyper跑鞋的剖析  马拉松手册",
    "brands": [
     "Nike"
    ]
@@ -1867,6 +2023,32 @@
    "abstract": "Reintroducing BASF Infinergy: From a Single E-TPU Innovation to a Broader TPU Platform&nbsp;&nbsp;World Footwear",
    "title_zh": "重新推出巴斯夫Infinergy：从单一的E-TPU创新到更广泛的TPU平台 - 世界制鞋",
    "abstract_zh": "重新推出巴斯夫Infinergy：从单一的E-TPU创新到更广泛的TPU平台  世界制鞋业",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · Covestro footwear foam",
+   "title": "Polyol for Polyurethane Market Size, Share & Forecast [2034] - Fortune Business Insights",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGozbk1ENzQ2VXZJVUxtQmlpSHNvblNVWGZoeEI2bEhERFZscmktWjh2X192TTY0UDVwb1NIeVZEOVQ5UWVSc0pBZWp1Y3YwcU9OSTdhM3k0S254SGZvcWhnYTJFNE5HMzd3NHZjOGhNUkdfRUc1MnJTM3I1N185RDY0NA?oc=5",
+   "date": "2026-11-30",
+   "abstract": "Polyol for Polyurethane Market Size, Share & Forecast [2034]&nbsp;&nbsp;Fortune Business Insights",
+   "title_zh": "聚氨酯用多元醇市场规模、份额和预测 [2034] - Fortune Business Insights",
+   "abstract_zh": "聚氨酯用多元醇市场规模、份额和预测 [2034]  Fortune Business Insights",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 国产跑鞋 新品",
+   "title": "10家跑鞋品牌齐聚「上海体博会」，越野跑元素持续加码？ - 腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ULW1SWlZ1V1RoN2xGUDZmbloySExqczVaX19OcWJpWHFQaWlIVGdSeVJ6WVlYZjZhMFNoT0dGV3pLNV9NbXh3a3ZVSHo0dlU1OXJINXpB?oc=5",
+   "date": "2026-11-30",
+   "abstract": "10家跑鞋品牌齐聚「上海体博会」，越野跑元素持续加码？&nbsp;&nbsp;腾讯新闻",
+   "title_zh": "10家跑鞋品牌齐聚「上海体博会」，越野跑元素持续加码？ - 腾讯新闻",
+   "abstract_zh": "10家跑鞋品牌齐聚「上海体博会」，越野跑元素持续加码？&nbsp;&nbsp;腾讯新闻",
    "brands": [
     "综合/其他"
    ]
@@ -1895,6 +2077,20 @@
    "abstract_zh": "OrthoLite Lift鞋垫采用超临界发泡技术  WWD",
    "brands": [
     "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 安踏 跑鞋 科技",
+   "title": "安踏品牌与FILA斐乐：科技平权与商品心智，支撑两个板块增长 - Sohu",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QYVdjTk1hQTZXWVRIY2xrbVFZSE1BRGJzUTdIcTZaR1Fpb3FCTUhvZWM3Wl9pcmh0c25qdGlZZVkwTW9uUTAydnJHbEhCRkFXcjZF?oc=5",
+   "date": "2026-11-25",
+   "abstract": "安踏品牌与FILA斐乐：科技平权与商品心智，支撑两个板块增长&nbsp;&nbsp;Sohu",
+   "title_zh": "安踏品牌与FILA斐乐：科技平权与商品心智，支撑两个板块增长 - Sohu",
+   "abstract_zh": "安踏品牌与FILA斐乐：科技平权与商品心智，支撑两个板块增长&nbsp;&nbsp;Sohu",
+   "brands": [
+    "FILA",
+    "安踏"
    ]
   },
   {
@@ -1977,6 +2173,20 @@
   },
   {
    "type": "news",
+   "source": "Google News · Nike Adidas new midsole foam",
+   "title": "Nike Vs Adidas Running Shoes: What’s the Difference - RunToTheFinish",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MRk8tdkhYQ0dseTBGWXhleldRNV8zVS0tTjljcHJTd25fdWdkLS16aTRzOWgycVU4WFZZR05fTUVrUGZRMEdndGw0ZmdnMDM3U3RzaU1VOWZOTWwtMm5RX3dWQXBRajg?oc=5",
+   "date": "2026-11-19",
+   "abstract": "Nike Vs Adidas Running Shoes: What’s the Difference&nbsp;&nbsp;RunToTheFinish",
+   "title_zh": "耐克与阿迪达斯跑鞋对比：有何区别 - RunToTheFinish",
+   "abstract_zh": "耐克与阿迪达斯跑鞋对比：有何区别  RunToTheFinish",
+   "brands": [
+    "Nike",
+    "adidas"
+   ]
+  },
+  {
+   "type": "news",
    "source": "Google News · 运动鞋 材料创新",
    "title": "巴斯夫聚氨酯鞋材协同创新中心揭牌仪式在巴斯夫广州南沙厂区举行 - https://www.parkworld.net/",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oT3ZiM3N3V3RvN1hHTkN2UFJtRlk4a2JROGxmZXRlTWJIU2o2a3NUUlRSTFlOQWxCcml6ckdQbzlpN2pDLVczaE4yWThYNDhza0hGaFVodjd5UQ?oc=5",
@@ -1990,13 +2200,13 @@
   },
   {
    "type": "news",
-   "source": "Google News · 超临界发泡 中底",
-   "title": "10公里跑鞋推荐:落地冲击、足弓承托与稳定性的关系 - TOM体育",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5odXRrNnRfN05WQVZJSmc2bHdYWDBPT2pyRUVKNTVRUFJFRUpkTy1NWS1wOVhjVWpNcmpIN1ZhaGJNNnpvUzI1NEduYXhHWllteDgwbXRwN0E?oc=5",
-   "date": "2026-11-18",
-   "abstract": "10公里跑鞋推荐:落地冲击、足弓承托与稳定性的关系&nbsp;&nbsp;TOM体育",
-   "title_zh": "10公里跑鞋推荐:落地冲击、足弓承托与稳定性的关系 - TOM体育",
-   "abstract_zh": "10公里跑鞋推荐:落地冲击、足弓承托与稳定性的关系&nbsp;&nbsp;TOM体育",
+   "source": "Google News · carbon plate running shoe technology",
+   "title": "The 12 Best Carbon-Plated Shoes for Racing 2026 - Runner's World",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoa1JOdEllaWF4ZnZNOVFVRG1qVnBRQU1EVW91V2ZoOVNXY08wTWxMVm9udUFTVmxHWFcwV1QwNGRJOThXeGh1bXY4TXQ5WWd3cXRTRVZVUEtmc2xuUWJ5SDNJNkE4VnJRWENpOU1UeVg0QWZmTHRN?oc=5",
+   "date": "2026-11-17",
+   "abstract": "The 12 Best Carbon-Plated Shoes for Racing 2026&nbsp;&nbsp;Runner's World",
+   "title_zh": "2026年12款最佳碳板跑鞋——《跑者世界》",
+   "abstract_zh": "2026年12款最佳碳板跑鞋  《跑者世界》",
    "brands": [
     "综合/其他"
    ]
@@ -2025,19 +2235,6 @@
    "abstract_zh": "世界500强企业加码投资广州南沙&nbsp;&nbsp;凤凰网",
    "brands": [
     "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · super foam running shoe midsole",
-   "title": "Nike's legendary Vaporfly is getting its biggest makeover in years, with a radical new carbon plate and a superfoam that promises 8% more energy return - T3",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56b0ZzMDY2VzViTzdNZWthX3V6aHQyUUVEdnJKeWZUb2xSTEJWRDdoaHlsemRqTExRNHRKdmt4dG8tQkZhbDlxTzE0WHlIbDktbzNPU0VReVcxOWpaVGFNbWx3TFJ4eU5GV0xGZlY1OTVHemR1d3c?oc=5",
-   "date": "2026-11-16",
-   "abstract": "Nike's legendary Vaporfly is getting its biggest makeover in years, with a radical new carbon plate and a superfoam that promises 8% more energy return&nbsp;&nbsp;T3",
-   "title_zh": "耐克的传奇跑鞋Vaporfly迎来了近年来最大的一次改款，采用了全新的碳板和超级泡沫材料，有望带来8%的能量回弹提升——T3",
-   "abstract_zh": "耐克的传奇跑鞋Vaporfly迎来了多年来最大的一次改款，采用了全新的碳板和超弹性泡棉，有望带来8%的能量回弹提升  T3",
-   "brands": [
-    "Nike"
    ]
   },
   {
@@ -2073,8 +2270,8 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMTNueFJZNmhFMHRwTkdMVXQwMlE5ZDlyUTZfQTdrbGpGcVRJOGl1djQ2RnlDb2ZzdDNZbXVUaG1oSlptLW9CR1dUaXBxalZuSUpJWUk3TUVydHdQTWFRR0ktUzZ6QXRF?oc=5",
    "date": "2026-11-15",
    "abstract": "7 Best Cushioned Walking Shoes in 2026&nbsp;&nbsp;RunRepeat",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "2026年7款最佳缓震步行鞋 - RunRepeat",
+   "abstract_zh": "2026年7款最佳缓震步行鞋  RunRepeat",
    "brands": [
     "综合/其他"
    ]
@@ -2099,8 +2296,8 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZOFVTNlNyVWpnRk1paHpQTjE5bXBLSzhxaXRyV1NrRlh5d19TZGpWNkllZWwwWDVxRWVvcXdPdVZxRFFlOXo1cFMtRVM1c1V2MUgyVEZ2VS1oZnRuWW5EQ19xZEdxQQ?oc=5",
    "date": "2026-11-11",
    "abstract": "7 Best Running Shoes For Walking in 2026&nbsp;&nbsp;RunRepeat",
-   "title_zh": "",
-   "abstract_zh": "",
+   "title_zh": "2026年7款最佳步行跑鞋 - RunRepeat",
+   "abstract_zh": "2026年7款最适合步行运动的跑鞋  RunRepeat",
    "brands": [
     "综合/其他"
    ]
@@ -2122,19 +2319,6 @@
   {
    "type": "news",
    "source": "Google News · 运动品牌 科技创新",
-   "title": "创新、人才、公益三线并进，徐汇企业阿迪达斯亮相第九届进博会 - ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lWHAyZmdka1o2YWU5VlJQNWJGeE9odmxseE1IWkhWZDJTdXpPbjdDcUNsX1p3ZmZJUEFSMzZlbEVsc3N5aDh3cUJQVVBvTUJER3FZUFp1Smc3S25CLVZIWQ?oc=5",
-   "date": "2026-11-08",
-   "abstract": "创新、人才、公益三线并进，徐汇企业阿迪达斯亮相第九届进博会&nbsp;&nbsp;ThePaper.cn",
-   "title_zh": "创新、人才、公益三线并进，徐汇企业阿迪达斯亮相第九届进博会 - ThePaper.cn",
-   "abstract_zh": "创新、人才、公益三线并进，徐汇企业阿迪达斯亮相第九届进博会&nbsp;&nbsp;ThePaper.cn",
-   "brands": [
-    "adidas"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 运动品牌 科技创新",
    "title": "瞄准中国客人运动需求，lululemon携三项中国首秀亮相进博会 - Jiemian.com",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtSXdJaG1VUjVMdDVGMFRTdzhfWWxrdkJaWUVBbFoxWGtRbTF2NE1vTzRsdzA1THM0b2EwdzdXYzNSUVhKV2pYdmxaUGZzTEtIWjlqTmRFbHU?oc=5",
    "date": "2026-11-07",
@@ -2147,197 +2331,13 @@
   },
   {
    "type": "news",
-   "source": "Google News · 跑鞋 美通社",
-   "title": "斯凯奇连续八年亮相进博会，以专业科技与全渠道布局引领\"破速\" 新篇 - 美通社",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wbGczeEpkZ1Zsekk0RmVfd1h4S0RaYTJMbTNoUFM3MHRoVXFtc0lpb2l1TEZiNDhiMXhPVzNmXzY5RktoN0xic3ZuTzBrY3BadlE4cmJCc1d6TTVyQXpOY0pxQXZJVDhPTzNJd1Z3?oc=5",
-   "date": "2026-11-06",
-   "abstract": "斯凯奇连续八年亮相进博会，以专业科技与全渠道布局引领\"破速\" 新篇&nbsp;&nbsp;美通社",
-   "title_zh": "斯凯奇连续八年亮相进博会，以专业科技与全渠道布局引领\"破速\" 新篇 - 美通社",
-   "abstract_zh": "斯凯奇连续八年亮相进博会，以专业科技与全渠道布局引领\"破速\" 新篇&nbsp;&nbsp;美通社",
-   "brands": [
-    "Skechers"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · Nike Adidas new midsole foam",
-   "title": "The best running shoes for forefoot and midfoot strikers - Solereview",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWlDWDZRVGREZFZZTmVaU0hYS3ctcDQ4aHE0MWI5MFFHSHc4OXNxVjh2ZHZpYXdveUtCdXNZV2J2amowcFZZS2lPVmNtTHRxY1NZQ0NVd3duelVXckR0aXBqakJTSnNrMk5DdmM0Ylg0blo0NFprZFZ5eThEN19Odkg4bG1TdTFNaXUyMg?oc=5",
-   "date": "2026-11-05",
-   "abstract": "The best running shoes for forefoot and midfoot strikers&nbsp;&nbsp;Solereview",
-   "title_zh": "",
-   "abstract_zh": "",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 运动品牌 美通社 发布",
-   "title": "迪桑特儿童发布2026滑雪系列 以专业科技陪伴少年「迎雪而上」 - 美通社",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12S0hmT0FOUzJyTG9SeTBOLUU2a2trRFVyNjUzOU5Wc3MwdXpYY1plVHNjVHMtMlpDaTV0T19tbkFUNFhoc2toU2drTDZ3VXdNcW5ZWnlvaw?oc=5",
-   "date": "2026-11-03",
-   "abstract": "迪桑特儿童发布2026滑雪系列 以专业科技陪伴少年「迎雪而上」&nbsp;&nbsp;美通社",
-   "title_zh": "迪桑特儿童发布2026滑雪系列 以专业科技陪伴少年「迎雪而上」 - 美通社",
-   "abstract_zh": "迪桑特儿童发布2026滑雪系列 以专业科技陪伴少年「迎雪而上」&nbsp;&nbsp;美通社",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 跑鞋 生物力学",
-   "title": "为何跑鞋的额外减震反而会增加脚部压力 - 华尔街日报中文网",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNOFRlUXplSjhiSlQ5VkIyNmxHb0VHRDZ0S2MtNmhNd0stM0pRTklKSTNldW9WY2k2WHZDdG8xRXhqeE13SC1UU2h1X2RtWXl0VzRkWWtsQ0VSUlpoQVN2S2dzZzF5RU1makhfMTlzQUx0Ump1T2VhY1ZrMF8tTWlabEh1TWt3ZjdUYl9GRHB2dTB1LThhVDdxRW94YTVrVzNrRUJ5MllGdjZub05yWXM3WjFPcG42ZUhjV3FrMGhhWDdWa3RpdHFlODZ5NFhyamZ0elRINGVXdDRscWpya1BzMTlMMTlNR0pwX1dXRVVPTGtqOV9KZUgza04wWlZoWWdDcjB2alE3alIwQ1VadHJ0eWtIZUIwclJrcWxTT2FuQXRfM01OdGc?oc=5",
-   "date": "2026-10-30",
-   "abstract": "为何跑鞋的额外减震反而会增加脚部压力&nbsp;&nbsp;华尔街日报中文网",
-   "title_zh": "为何跑鞋的额外减震反而会增加脚部压力 - 华尔街日报中文网",
-   "abstract_zh": "为何跑鞋的额外减震反而会增加脚部压力&nbsp;&nbsp;华尔街日报中文网",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 运动品牌 美通社 发布",
-   "title": "聚力启新程，共逐竞技荣光，ASICS 亚瑟士携手上海田径运动中心开启战略合作 - 美通社",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sTzJRQkhSUFZBbE16c2hMaktiYnpGMHY1RlB5YVNhS1hubjYxbC14S1dQZnRPNUhyQ2daeHpqV3UxcEk5d1hxMC1VcHJvaHc4YTI1SmNrSQ?oc=5",
-   "date": "2026-10-30",
-   "abstract": "聚力启新程，共逐竞技荣光，ASICS 亚瑟士携手上海田径运动中心开启战略合作&nbsp;&nbsp;美通社",
-   "title_zh": "聚力启新程，共逐竞技荣光，ASICS 亚瑟士携手上海田径运动中心开启战略合作 - 美通社",
-   "abstract_zh": "聚力启新程，共逐竞技荣光，ASICS 亚瑟士携手上海田径运动中心开启战略合作&nbsp;&nbsp;美通社",
-   "brands": [
-    "ASICS"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · PEBA midsole running shoe",
-   "title": "We Tested the Plushest Running Shoes for Long Runs, Recovery Miles, and Everyday Training - Runner's World",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13ODdKZVZ4ek5GdWp2T2R0UFlIeFpPWFBmeGV4ZFNoQ1F3UWd3b3kybGJ4YmM3OFhJbkV6S0ZneE5RN2xDcDV5NWtCZ19wdjBjZmRhQlZUQU40VmVEV0hJUS1YUWhyWkRwZk42VzZsWjFlNUFYanVRSFAwNjdRQQ?oc=5",
-   "date": "2026-10-28",
-   "abstract": "We Tested the Plushest Running Shoes for Long Runs, Recovery Miles, and Everyday Training&nbsp;&nbsp;Runner's World",
-   "title_zh": "我们测试了最舒适的跑鞋，适合长跑、恢复性跑步和日常训练 - Runner's World",
-   "abstract_zh": "我们测试了最舒适的跑步鞋，适合长跑、恢复性跑步和日常训练  Runner's World",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 李宁 跑鞋 科技",
-   "title": "跑鞋成为运动品牌增长关键：耐克、阿迪达斯与昂跑、Hoka加码中产跑者市场 - 虎嗅网",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFTEUyVk82OEJfcDNhS1NlZ1BOc0NPcHJQYks0RDkwQWw0dHRTV3dQd2NaX0VuZTRSUlA4empYQkp4cWVTSkdVdzJOekw3S0Rjc2xCLQ?oc=5",
-   "date": "2026-10-27",
-   "abstract": "跑鞋成为运动品牌增长关键：耐克、阿迪达斯与昂跑、Hoka加码中产跑者市场&nbsp;&nbsp;虎嗅网",
-   "title_zh": "跑鞋成为运动品牌增长关键：耐克、阿迪达斯与昂跑、Hoka加码中产跑者市场 - 虎嗅网",
-   "abstract_zh": "跑鞋成为运动品牌增长关键：耐克、阿迪达斯与昂跑、Hoka加码中产跑者市场&nbsp;&nbsp;虎嗅网",
-   "brands": [
-    "Nike",
-    "adidas",
-    "On"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 碳板 跑鞋",
-   "title": "特步三季度销售下滑，为何“马拉松统治力”没能撑住业绩？ - 36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvZWY5UloteUNCcDVVSVQtNWp4dTF1ZXZPRHZadGJjYlp5eHdVb0VYdFZ3ajdfWExzQjZqT2FybGM3bnZERzJSRDVHT3M2bUl2TWZv?oc=5",
-   "date": "2026-10-23",
-   "abstract": "特步三季度销售下滑，为何“马拉松统治力”没能撑住业绩？&nbsp;&nbsp;36Kr",
-   "title_zh": "特步三季度销售下滑，为何“马拉松统治力”没能撑住业绩？ - 36Kr",
-   "abstract_zh": "特步三季度销售下滑，为何“马拉松统治力”没能撑住业绩？&nbsp;&nbsp;36Kr",
-   "brands": [
-    "特步"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 跑鞋 中底 科技",
-   "title": "New Balance 990v7官方照曝光！前6代设计特色、中底科技与演进史 - 香港01",
-   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNdkoyOFJqRzRrU0FfcVNnS3c0TlB5eFh5Mm1fN1Q0aUlPc1JoWE5fbGN2NkZtbkk2NnkzUnQyUlU3RVZ6VEh6UWRXM0UzekJ5OXRWRHY0djhOdUo3elJ5dGxRc1dTVDQ5aW5CM2V5UVJFbG90TDE3RjQ0MFF2bXNDalIxVlFCakh1OEdqQmRkUU9rZE9vZGtWWUdPSHBNek1CLXFrNHNDeTNwOFJEc0lzWjZJRk9CWG9zcUYwYnBTTGREZjZVWGhNOUFhODBDcktOOUhaQVFNbEk1WjEwZmgxbG1mTUtDb1ZPN2NQMTFuaTlkd01EWEpaZk1LVmRLaXB5QXlSdTYwN2NnS1BFQVBnTWRlM3RFUnU0NTJ5ajVVNmZoZEtrZXB4UkRlU011aGw5RHI0UFpybHFxc1hob1N3TzJfYzhnam5aR09lNlM5dVJpSlJFMDh6c3k3V09lX0Vl?oc=5",
-   "date": "2026-10-21",
-   "abstract": "New Balance 990v7官方照曝光！前6代设计特色、中底科技与演进史&nbsp;&nbsp;香港01",
-   "title_zh": "New Balance 990v7官方照曝光！前6代设计特色、中底科技与演进史 - 香港01",
-   "abstract_zh": "New Balance 990v7官方照曝光！前6代设计特色、中底科技与演进史&nbsp;&nbsp;香港01",
-   "brands": [
-    "New Balance"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 运动品牌 科技创新",
-   "title": "鞋还是福建鞋，蹚出的已是“智”造路——全球运动装备创新设计大赛金奖的背后- 经济 - 东南网",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tZk9vajBNSWluMmphbFRYb0xFMUxVbURtXzNrWHBRM2UySmIxbXhoZy1hbnpydmVldm5DbnBvVnlVYWNZZDh0Nkl5WUV6MjFuaXRuTzlTZFJvTGVXU1pWRHBZbkJQdw?oc=5",
-   "date": "2026-10-21",
-   "abstract": "鞋还是福建鞋，蹚出的已是“智”造路——全球运动装备创新设计大赛金奖的背后- 经济&nbsp;&nbsp;东南网",
-   "title_zh": "鞋还是福建鞋，蹚出的已是“智”造路——全球运动装备创新设计大赛金奖的背后- 经济 - 东南网",
-   "abstract_zh": "鞋还是福建鞋，蹚出的已是“智”造路——全球运动装备创新设计大赛金奖的背后- 经济&nbsp;&nbsp;东南网",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 运动鞋 材料创新",
-   "title": "第三届全球运动装备创新设计大赛圆满收官 - TOM消费",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ya0lRTk11aFNETXloN0hXWktnUzNjY3RPTm5jSnl4bzU1akhqVGdRWndCd2tNUkpKbUN6SzZWOTZxSmZ5VkhFdlpjVEhseUlJWXd0NXItcDd6dw?oc=5",
-   "date": "2026-10-21",
-   "abstract": "第三届全球运动装备创新设计大赛圆满收官&nbsp;&nbsp;TOM消费",
-   "title_zh": "第三届全球运动装备创新设计大赛圆满收官 - TOM消费",
-   "abstract_zh": "第三届全球运动装备创新设计大赛圆满收官&nbsp;&nbsp;TOM消费",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · PEBA 中底",
-   "title": "超轻越野跑鞋有哪些？三款主流产品的轻量化技术路径 - 品玩",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zMXV2RTVweXMtMXpOc0tQS055V05vLXdEMDJKWGdLT3hWT2VKWXE0WkNYdDFnVGpUQ0RRWVFGenI3b2dsZGthdw?oc=5",
-   "date": "2026-10-20",
-   "abstract": "超轻越野跑鞋有哪些？三款主流产品的轻量化技术路径&nbsp;&nbsp;品玩",
-   "title_zh": "超轻越野跑鞋有哪些？三款主流产品的轻量化技术路径 - 品玩",
-   "abstract_zh": "超轻越野跑鞋有哪些？三款主流产品的轻量化技术路径&nbsp;&nbsp;品玩",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · Nike Adidas new midsole foam",
-   "title": "These Are the 10 Marathon Shoes Our Testers Trust on Race Day - Outside Magazine",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjVXByTHFxVi1tSWVGTjNMR0oyenFvdkFVZ0NZLUNUdjliOUdDRlZ4dDdHWG1GUGtVZ3pVallMN1ZkVktjRnRES21Xek5NdGplaHBuYWVDbEhPaVh3R0hFMTB2ckFwcEtKaFg1V3RBaEI5RjFNUWp0UF81WWJSZWs?oc=5",
-   "date": "2026-10-19",
-   "abstract": "These Are the 10 Marathon Shoes Our Testers Trust on Race Day&nbsp;&nbsp;Outside Magazine",
-   "title_zh": "",
-   "abstract_zh": "",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 运动鞋 材料创新",
-   "title": "这些材料正取代时尚产业中的动物基产品| World Economic Forum - World Economic Forum",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTBxNkdocXloQ3J4UzlLeEZSQ0EyNHJYY21LVDE1YVFDcDM0aVNYaVk4cnEyRi1fOW1FOHVKWTU5N3RZeUp1Z1E5Z01HRk9xZTcyVWlMMmtibmhMTzYyLTVJbFo4aUM2MkpsYlJJbXY1UDZRbmRfNGVSZzVSWlFWVmsxWFZuVm5Ec0h0SlQ4R2kxdUN1Wm5XUE5ndnBMTUpJUjNCRXlkY1lRU0JERnNkWnVlaWF3NTZFUEREN1A5ZU0tbFJPR1ptZjgtdVI?oc=5",
-   "date": "2026-10-17",
-   "abstract": "这些材料正取代时尚产业中的动物基产品| World Economic Forum&nbsp;&nbsp;World Economic Forum",
-   "title_zh": "这些材料正取代时尚产业中的动物基产品| World Economic Forum - World Economic Forum",
-   "abstract_zh": "这些材料正取代时尚产业中的动物基产品| World Economic Forum&nbsp;&nbsp;World Economic Forum",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 碳板 跑鞋",
-   "title": "2026年半马跑鞋推荐：三款碳板竞速跑鞋深度解析 - 凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yVGNCZUFEOUxtZHhMQlVvVDJUNTMyRFVhS3dFaktWeTBwekhTVmVHZWlkQUFHbTdSSnlrLU1CNzRBQ1ZySlNYTThXQlQ?oc=5",
-   "date": "2026-10-16",
-   "abstract": "2026年半马跑鞋推荐：三款碳板竞速跑鞋深度解析&nbsp;&nbsp;凤凰网",
-   "title_zh": "2026年半马跑鞋推荐：三款碳板竞速跑鞋深度解析 - 凤凰网",
-   "abstract_zh": "2026年半马跑鞋推荐：三款碳板竞速跑鞋深度解析&nbsp;&nbsp;凤凰网",
+   "source": "Google News · 运动品牌 财报",
+   "title": "运动市场价格直降 低至骨折价狂欢 - 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45MUNSSk4zLTdSX2dqYUNaS054MWhpQjh1Zkw2U3BIMXJTbmFHeVBnblFUd2VEODBoZG5TaTdqUHlaR0x4SG5EWUhNdC1pX0trbFQ0?oc=5",
+   "date": "2026-11-07",
+   "abstract": "运动市场价格直降 低至骨折价狂欢&nbsp;&nbsp;36Kr",
+   "title_zh": "运动市场价格直降 低至骨折价狂欢 - 36Kr",
+   "abstract_zh": "运动市场价格直降 低至骨折价狂欢&nbsp;&nbsp;36Kr",
    "brands": [
     "综合/其他"
    ]
@@ -2722,7 +2722,7 @@
    "date": "2026-12-03",
    "applicant": "Hmbay Patents Llc",
    "abstract": "Method for displaying a message summary by analyzing the message to identify a sending institution and a message type. A message cluster is determined from the sending institution and repository of messages for multiple users. Extracted items can be identified in the message using the message type. Then the message summary can be generated using the extracted items, the message cluster, and the message structure. These summaries can be used to efficiently summarize a large volume of messages compactly.",
-   "abstract_zh": "",
+   "abstract_zh": "通过分析消息以识别发送机构和消息类型来显示消息摘要的方法。根据发送机构和多用户消息存储库确定消息群组。可以使用消息类型在消息中识别提取的项目。然后，可以使用提取的项目、消息群组和消息结构生成消息摘要。 这些摘要可用于高效地将大量消息浓缩为简明扼要的摘要。",
    "url": "https://patents.google.com/patent/US20260387457A1/en",
    "brands": [
     "综合/其他"
@@ -2733,12 +2733,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Connected injection devices with status sensing systems",
-   "title_zh": "",
+   "title_zh": "带状态传感系统的联网注射器械",
    "number": "US20260382839A1",
    "date": "2026-12-03",
    "applicant": "Eli Lilly And Company",
    "abstract": "An injection device assembly including a housing, a syringe, a drive mechanism and one or more sensing systems are described. The drive mechanism advances the syringe from a storage position to an injection position, and a plunger advances the syringe piston from an initial position to a final position. The status sensing system may include one or more main PCB(s) disposed in an end portion of the injection device assembly's housing. The system may determine various parameters related to an operational status of the injection device, including the location of the device's components, an amount",
-   "abstract_zh": "",
+   "abstract_zh": "本发明描述了一种注射装置组件，其包括外壳、注射器、驱动机构和一个或多个传感系统。驱动机构将注射器从储存位置推进到注射位置，活塞杆将注射器活塞从初始位置推进到最终位置。状态传感系统可包括设置在注射装置组件外壳端部的一个或多个主PCB。 系统可确定与注射装置的运行状态相关的各种参数，包括装置组件的位置、",
    "url": "https://patents.google.com/patent/US20260382839A1/en",
    "brands": [
     "综合/其他"
@@ -2749,12 +2749,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Arthropod control compositions and methods",
-   "title_zh": "",
+   "title_zh": "节肢动物控制组合物和方法",
    "number": "US20260381676A1",
    "date": "2026-12-03",
    "applicant": "Tyratech, Inc.",
    "abstract": "The present invention relates to compositions and methods related to controlling arthropods. Embodiments of the invention include compositions for controlling an arthropod, which can include one or more plant essential oils and methods for using these compositions. The plant essential oils, when combined, can have a synergistic effect.",
-   "abstract_zh": "",
+   "abstract_zh": "本发明涉及与控制节肢动物有关的组合物和方法。本发明的实施例包括用于控制节肢动物的组合物，其可包括一种或多种植物精油，以及使用这些组合物的方法。植物精油在组合时可以具有协同作用。",
    "url": "https://patents.google.com/patent/US20260381676A1/en",
    "brands": [
     "综合/其他"
@@ -2765,12 +2765,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Spatially encoded biological assays",
-   "title_zh": "",
+   "title_zh": "空间编码生物测定",
    "number": "US20260384836A1",
    "date": "2026-12-03",
    "applicant": "Prognosys Biosciences, Inc.",
    "abstract": "The present invention provides assays and assay systems for use in spatially encoded biological assays. The invention provides an assay system comprising an assay capable of high levels of multiplexing where reagents are provided to a biological sample in defined spatial patterns; instrumentation capable of controlled delivery of reagents according to the spatial patterns; and a decoding scheme providing a readout that is digital in nature.",
-   "abstract_zh": "",
+   "abstract_zh": "本发明提供了用于空间编码生物学测定的测定和测定系统。本发明提供了一种检测系统，其包括能够实现高水平多重检测的检测方法（其中将试剂以确定的空间图案提供给生物样品）、能够根据空间图案受控递送试剂的仪器以及提供本质上为数字的读数的解码方案。",
    "url": "https://patents.google.com/patent/US20260384836A1/en",
    "brands": [
     "综合/其他"
@@ -2781,12 +2781,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Content tagging",
-   "title_zh": "",
+   "title_zh": "内容标记",
    "number": "US20260387236A1",
    "date": "2026-12-03",
    "applicant": "Snap Inc.",
    "abstract": "Systems, methods, devices, media, and computer readable instructions are described for local image tagging in a resource constrained environment. One embodiment involves processing image data using a deep convolutional neural network (DCNN) comprising at least a first subgraph and a second subgraph, the first subgraph comprising at least a first layer and a second layer, processing, the image data using at least the first layer of the first subgraph to generate first intermediate output data; processing, by the mobile device, the first intermediate output data using at least the second layer o",
-   "abstract_zh": "",
+   "abstract_zh": "本文描述了用于在资源受限环境中进行本地图像标记的系统、方法、设备、介质和计算机可读指令。 一个实施例涉及使用深度卷积神经网络 (DCNN) 处理图像数据，该深度卷积神经网络 (DCNN) 包括至少一个第一子图和一个第二子图，其中第一子图包括至少一个第一层和一个第二层；使用第一子图的至少第一层处理图像数据以生成第一中间输出数据；由移动设备使用至少第二层处理第一中间输出数据。 er o",
    "url": "https://patents.google.com/patent/US20260387236A1/en",
    "brands": [
     "综合/其他"
@@ -2797,7 +2797,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "System and method for information recommendation",
-   "title_zh": "",
+   "title_zh": "信息推荐系统和方法",
    "number": "US20260387214A1",
    "date": "2026-12-03",
    "applicant": "Hithink Financial Services Inc.",
@@ -2813,7 +2813,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Treatment of hcm with pyrimidinedione compounds",
-   "title_zh": "",
+   "title_zh": "使用嘧啶二酮化合物治疗HCM",
    "number": "US20260382611A1",
    "date": "2026-12-03",
    "applicant": "MyoKardia, Inc.",
@@ -2829,7 +2829,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Article of apparel including a bladder",
-   "title_zh": "",
+   "title_zh": "带气囊的服装",
    "number": "US20260381760A1",
    "date": "2026-12-03",
    "applicant": "Nike, Inc.",
@@ -2845,7 +2845,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Dual-Functionality Cleaning Head",
-   "title_zh": "",
+   "title_zh": "双功能清洁头",
    "number": "US20260381935A1",
    "date": "2026-12-03",
    "applicant": "Matic Robots, Inc.",
@@ -2861,7 +2861,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Rowing machines, systems including rowing machines, and methods for using …",
-   "title_zh": "",
+   "title_zh": "划船机、包括划船机的系统以及使用……的方法",
    "number": "US20260388759A1",
    "date": "2026-12-03",
    "applicant": "Rom Technologies, Inc.",
@@ -2941,7 +2941,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Foldable solar panel",
-   "title_zh": "",
+   "title_zh": "折叠式太阳能电池板",
    "number": "US12819608B2",
    "date": "2026-12-01",
    "applicant": "Lat Enterprises, Inc.",
@@ -3005,7 +3005,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Footwear heel spring device",
-   "title_zh": "",
+   "title_zh": "鞋跟弹簧装置",
    "number": "US20260372449A1",
    "date": "2026-11-26",
    "applicant": "Nike, Inc.",
@@ -3021,7 +3021,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Footwear heel spring device",
-   "title_zh": "",
+   "title_zh": "鞋跟弹簧装置",
    "number": "US20260372448A1",
    "date": "2026-11-26",
    "applicant": "Nike, Inc.",
@@ -3037,7 +3037,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Upper for an article of footwear with a lattice structure",
-   "title_zh": "",
+   "title_zh": "具有网格结构的鞋类鞋面",
    "number": "US20260375412A1",
    "date": "2026-11-26",
    "applicant": "Nike, Inc.",
@@ -3069,7 +3069,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Reel based lacing system",
-   "title_zh": "",
+   "title_zh": "卷盘式系带系统",
    "number": "US20260372453A1",
    "date": "2026-11-26",
    "applicant": "Boa Technology, Inc.",
@@ -3085,7 +3085,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Sequentially operated modules",
-   "title_zh": "",
+   "title_zh": "顺序操作的模块",
    "number": "US20260373581A1",
    "date": "2026-11-26",
    "applicant": "May Patents Ltd.",
@@ -3101,7 +3101,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Sequentially operated modules",
-   "title_zh": "",
+   "title_zh": "顺序操作的模块",
    "number": "US20260373580A1",
    "date": "2026-11-26",
    "applicant": "May Patents Ltd.",
