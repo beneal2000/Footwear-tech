@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T04:44+00:00",
+ "updated_at": "2026-12-23T03:56+00:00",
  "papers": [
   {
    "type": "paper",
@@ -235,6 +235,28 @@
   },
   {
    "type": "paper",
+   "source": "PubMed",
+   "tag": "后跟 / 稳定性",
+   "title": "The role of in-shoe orthotics for the prevention and treatment of Achilles tendinopathy: A systematic review and meta-analysis",
+   "date": "2026-11-24",
+   "authors": [
+    "Norrish CHT",
+    "Abrar M",
+    "Wasan DS",
+    "Turner SF"
+   ],
+   "venue": "Foot (Edinburgh, Scotland)",
+   "abstract": "This systematic review and meta-analysis investigated the role of in-shoe orthotics in both preventing and treating Achilles tendinopathy (AT). Midfoot instability, commonly linked to a medial deviation of the subtalar joint axis, may increase the load on the Achilles tendon during heel lift, potentially contributing to the development of AT. In-shoe orthotics aim to stabilise the midfoot and provide a mechanical advantage through heel elevation, which may reduce strain on the tendon. The study adhered to PRISMA guidelines, and risk of bias was assessed using the Newcastle-Ottawa scale or the Cochrane RoB2 tool for randomised trials. Two main outcomes were evaluated: the incidence of AT in at-risk populations (prevention arm) and the effectiveness of orthotics in improving symptoms in those with established AT (treatment arm). Log Odds Ratios (OR) and Standardised Mean Differences (SMD) ",
+   "doi": "10.1016/j.foot.2026.102313",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43077772/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
    "source": "OpenAlex",
    "tag": "后跟 / 稳定性",
    "title": "Biomechanical Correlates of Soccer-Related Lower-Extremity Injury Vulnerability with Foot–Ankle and Footwear–Surface Implications: Biomechanical Correlates of Soccer Injury Vulnerability",
@@ -354,6 +376,28 @@
    "url": "https://doi.org/10.1152/japplphysiol.90273.2026",
    "title_zh": "表面刚度和跳跃频率对人体跳跃代谢成本和生物力学的相互作用",
    "abstract_zh": "使用串联式被动弹性装置（如地面和鞋子）可以降低弹跳步态（如跑步和跳跃）的代谢成本。代谢成本的这些降低可能是由于使用较不刚硬的地面或鞋履时，腿部刚度和地面接触时间增加所致。我们研究了表面刚度的变化如何影响不同频率下跳跃的代谢成本和生物力学。 由于跳跃频率的变化会导致腿部刚度和地面接触时间的变化，我们假设在弹性表面上跳跃的代谢消耗",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "后跟 / 稳定性",
+   "title": "Effects of footwear type and stair riser height on ankle inversion proprioception during stair descent in healthy young females",
+   "date": "2026-10-20",
+   "authors": [
+    "Chen Y",
+    "Cao J",
+    "Lyu M",
+    "Xu C"
+   ],
+   "venue": "Frontiers in bioengineering and biotechnology",
+   "abstract": "To investigate ankle inversion proprioception during stair descent in healthy young females under two footwear conditions and at two riser heights. Eighteen healthy young females participated. Ankle inversion proprioception was assessed using the Ankle Inversion Discrimination Apparatus for Landing (AIDAL) during stair descent while wearing flat shoes (FS) and high heel shoes (HHS) at stair riser heights of 15 cm and 30 cm. Receiver operating characteristic (ROC) curves were plotted, and the area under the ROC curve (AUC) was calculated as the ankle proprioception score. A two-way analysis of variance (ANOVA) was employed to examine the effects of riser height and footwear type on ankle inversion proprioception. A two-way ANOVA revealed a significant main effect of footwear type on ankle inversion proprioception (F = 7.513, p = 0.014, &#x3b7;p2 = 0.306). No significant main effect was fo",
+   "doi": "10.3389/fbioe.2026.1911629",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42978733/",
+   "title_zh": "",
+   "abstract_zh": "",
    "brands": [
     "综合/其他"
    ]
@@ -641,6 +685,28 @@
   },
   {
    "type": "paper",
+   "source": "PubMed",
+   "tag": "后跟 / 稳定性",
+   "title": "Development of a Novel Modular Footwear Setup for Testing the Isolated Biomechanical Effects of Footwear Features",
+   "date": "2026-09-01",
+   "authors": [
+    "Sarlak H",
+    "Shakir K",
+    "Rogati G",
+    "Sartorato G"
+   ],
+   "venue": "Journal of foot and ankle research",
+   "abstract": "In footwear science, the effect of specific design features on biomechanical parameters during common motor tasks is often confounded by simultaneous changes in other shoe conditions. This study proposes and assesses the repeatability of a new tool, namely the Modular Footwear Setup (MFS), to assess the effects of midsole modifications on lower-limb joint kinematics and in-shoe pressure measurements. The MFS uses a micro-hook-and-loop fastening system and a custom alignment device to enable fast and reliable midsole attachment/detachment to/from the upper. Repeatability of joint kinematics and in-shoe pressure parameters was tested in 10 healthy participants (5M, 5F; age&#xa0;=&#xa0;33.2&#xa0;&#xb1;&#xa0;9.2&#xa0;yrs; BMI&#xa0;=&#xa0;21.5&#xa0;&#xb1;&#xa0;2.8&#xa0;kg*m-2) across three walking sessions. The effect of the MFS fixation method was assessed by comparing relevant biomechanical",
+   "doi": "10.1002/jfa2.70203",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42627727/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
    "source": "Europe PMC",
    "tag": "AFT / 跑鞋技术",
    "title": "Rocker Geometry in Running Footwear: A Scoping Review of Definitions, Commercial Descriptors and Outcome Measures",
@@ -773,6 +839,28 @@
   },
   {
    "type": "paper",
+   "source": "PubMed",
+   "tag": "后跟 / 稳定性",
+   "title": "Development of a Stability Criterion for Men's Basketball Shoes During Mediolateral Cutting Maneuvers",
+   "date": "2026-07-24",
+   "authors": [
+    "Izhiman Y",
+    "Calvert LB",
+    "Meehan-Numminen LTK",
+    "Ahsan Z"
+   ],
+   "venue": "Annals of biomedical engineering",
+   "abstract": "Ankle and knee injuries are common in court sports such as basketball and tennis, where there is an emphasis on cutting maneuvers and cleats are not a viable footwear solution. Such maneuvers generate substantial lateral ground reaction forces with the potential to overcome native anatomic ankle stability. The goal of this study was to develop a simple criterion that could be applied to assess the design of basketball shoes in an effort to enhance ankle stability and subsequently reduce lower extremity injuries. The criterion relates the foot's vertical force (Fv) and mediolateral force (Fml) to the sole and wall thicknesses of the shoe through a critical ratio F v t F ml h , where a critical ratio of is less than 1 denotes shoe instability. To evaluate our proposed criterion, a closed-form analysis combining force data from cutting movements characterized in previously published studies",
+   "doi": "10.1007/s10439-026-04298-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42498917/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
    "source": "Europe PMC",
    "tag": "中底材料 / 发泡",
    "title": "Footwear Characteristics and Their Impact on Gait and Balance in Older Adults: A Systematic Review of Recent Evidence",
@@ -810,6 +898,27 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42393908/",
    "title_zh": "改变先进跑鞋中底的顺应性如何影响额状面运动学与动力学？",
    "abstract_zh": "与传统的远距离跑鞋相比，先进的鞋类技术远距离跑鞋（ AFT ）已被证明可以降低以给定速度跑步的氧气成本。这可能至少部分是由AFT的合规、弹性中底特性驱动的。增加后中底的顺应性可以进一步提高运行经济性，但也可能导致正面平面运动增加，从而导致不稳定性。 本研究使用一种具有三种不同中底特性的先进鞋类技术跑鞋，量化了跑步时的正面平面运动学和动力学。三种鞋子条件的Asker C合规值分别为C-55、C-45和C-25。21名男性和女性跑步者在力学仪器的跑步机上以两种速度在每种鞋子条件下跑步，同时同步记录运动学。 正面平面地面反作用力和后脚， kn",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "后跟 / 稳定性",
+   "title": "Study on Ergonomic Footwear Design framework informed by lower limb Biomechanical Characteristics",
+   "date": "2026-06-30",
+   "authors": [
+    "Zhongliang Z",
+    "Lihong L",
+    "Jinyuan T"
+   ],
+   "venue": "Work (Reading, Mass.)",
+   "abstract": "BackgroundFoot ailments like plantar fasciitis are increasingly prevalent, exacerbated by improper footwear and urban environments that alter natural biomechanics, necessitating ergonomic solutions.ObjectiveThis study aims to develop an integrated ergonomic footwear design framework grounded in the biomechanical characteristics of the lower limb. The goal is to translate principles of dynamics and kinematics into practical design strategies that enhance comfort, prevent injury, and improve mobility across diverse populations.MethodsAn interdisciplinary approach was employed, synthesizing findings from biomechanical literature, material science, and ergonomic design. The methodology involved analyzing the interaction between foot anatomy, gait mechanics, and existing footwear shortcomings to derive data-driven design principles for key components including the toe box, rocker sole, arch s",
+   "doi": "10.1177/10519815261462136",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42378044/",
+   "title_zh": "",
+   "abstract_zh": "",
    "brands": [
     "综合/其他"
    ]
@@ -947,6 +1056,28 @@
   {
    "type": "paper",
    "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Biomechanics associated with bone stress injuries while using advanced footwear technology in elite distance runners",
+   "date": "2026-05-01",
+   "authors": [
+    "Bruneau MM",
+    "Gaudette LW",
+    "Sirls E",
+    "Hollander K"
+   ],
+   "venue": "PM & R : the journal of injury, function, and rehabilitation",
+   "abstract": "Advanced footwear technology (AFT) is commonly used by runners during training and competition. Prior work has characterized improvements in running economy and performance. No prior work has explored whether running with AFT changes biomechanics associated with bone stress injury (BSI). To measure biomechanics while running in an AFT (with a carbon fiber plate), lightweight foam (responsive foam), and neutral shoe footwear in elite distance runners. Cross-sectional cohort study. Academic medical multisite hospital system. Healthy elite male and female distance runners. Participants ran in three different shoes (neutral, responsive foam, and AFT) in a randomized order at three self-selected speeds: training effort, a tempo run, and a 5-km race speed. Biomechanical variables associated with BSI were measured during each speed and shoe condition: rearfoot eversion excursion, rearfoot evers",
+   "doi": "10.1002/pmrj.70153",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42026723/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
    "tag": "AFT / 跑鞋技术",
    "title": "Longitudinal bending stiffness of marathon shoes alters ground reaction force frequency dynamics in elite runners",
    "date": "2026-04-28",
@@ -1007,6 +1138,97 @@
    "abstract_zh": "精英运动员不断打破新纪录，同时跑鞋设计不断发展、分化并融入新技术。鞋子设计大致分为简约鞋、传统鞋和极简鞋。每双鞋都有独特的设计，其特点由鞋跟高度、鞋跟高度、鞋跟到脚趾的跌落、足弓支撑、垫子、重量和由此产生的生物力学来定义。 目前跑步相关伤害的流行病学与经验水平、每周数量和训练进度相关，但文献目前表明鞋类的影响有限。尽管生物力学研究证明了鞋类对机械力和压力源的影响，但临床相关结果有限。 尽管缺乏确凿的证据，跑步者和临床医生通常仍然认为鞋子是预防伤害的关键因素。这篇叙述性评论强调了",
    "brands": [
     "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Hollow-Structured Advanced Footwear Technology Improves Running Economy Through Enhanced Energy Storage and Return in Sub-3-Hour Non-Rearfoot Strike Marathon Runners",
+   "date": "2026-04-01",
+   "authors": [
+    "Suo B",
+    "Fu F",
+    "Wu K",
+    "Wang J"
+   ],
+   "venue": "Scandinavian journal of medicine & science in sports",
+   "abstract": "This study investigated the effects of a hollow-structured advanced footwear technology (HAFT) compared with a normal advanced footwear technology (NAFT) on running economy (RE) and lower-limb biomechanics in habitual non-rearfoot strike (NRFS) runners. Sixteen male NRFS runners completed biomechanical and metabolic testing under both footwear conditions at a constant speed of 15&#x2009;km/h. Compared with NAFT, the HAFT reduced energy cost by 2.9% after corrected for shoe mass (HAFT: 14.54&#x2009;&#xb1;&#x2009;1.00&#x2009;W/kg; NAFT: 14.98&#x2009;&#xb1;&#x2009;1.09&#x2009;W/kg; p&#x2009;=&#x2009;0.001). Meanwhile, when running in the HAFT, which featured greater midsole compression (HAFT: 2.35&#x2009;&#xb1;&#x2009;0.08&#x2009;cm; NAFT: 1.69&#x2009;&#xb1;&#x2009;0.08&#x2009;cm; p&#x2009;&lt;&#x2009;0.001), higher energy storage (HAFT: 15.64&#x2009;&#xb1;&#x2009;1.45&#x2009;J; NAFT: 11.03",
+   "doi": "10.1111/sms.70280",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41964476/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Performance Benefits Without Added Injury Risk? Effects of Advanced Footwear Technology on Running Economy and Biomechanical Risk in Recreational Runners",
+   "date": "2026-04-01",
+   "authors": [
+    "Wang W",
+    "Potthast W",
+    "Torniainen K",
+    "Xu S"
+   ],
+   "venue": "Scandinavian journal of medicine & science in sports",
+   "abstract": "Advanced footwear technology (AFT) has reshaped distance running performance, but concerns remain regarding its potential biomechanical implications discussed in the injury literature. This study investigates whether the improved running economy provided by AFT occurs without systematic increases in biomechanical variables that have been discussed in the literature in relation to running-related injuries. Thirty recreational runners completed treadmill trials in three shoe conditions: Nike Vaporfly 3 (NV3; PEBA foam + carbon-fiber plate), Nike Invincible 3 (NI3; PEBA foam), and Brooks Levitate 5 (BL5; TPU foam). Running in each shoe was conducted at 10.8 and 12.6&#x2009;km&#xb7;h-1. Oxygen uptake, heart rate (HR), and biomechanical variables related to injury risk (vertical average loading rate (VALR), vertical instantaneous loading rate (VILR), braking impulse, contact time, and contral",
+   "doi": "10.1111/sms.70275",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41954032/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "Nike",
+    "Brooks"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Finite element analysis-based optimization of longitudinal bending stiffness and rearfoot stability in carbon-plated running shoes",
+   "date": "2026-03-30",
+   "authors": [
+    "Kim S",
+    "Lim Y",
+    "Jung S",
+    "Quagliato L"
+   ],
+   "venue": "Frontiers in bioengineering and biotechnology",
+   "abstract": "The carbon-plated midsole in running shoes plays a pivotal role in enhancing the runner's performance by storing and releasing energy. A key factor in running shoes is the Longitudinal Bending Stiffness (LBS), where higher LBS usually improves energy efficiency by enhancing energy return during a running cycle. However, a critical trade-off exists: excessive LBS can diminish performance and may increase the risk of injury. To this end, this study aims to model and optimize the balance between energy efficiency and stability through finite element analysis (FEA). Specifically, the LBS was systematically adjusted by varying midsole foam materials and carbon plate thicknesses. A total of two FEA models were employed: a three-point bending simulation accessing LBS, and a lateral loading model accessing rearfoot stability. Boundary conditions for both models were defined through preliminary s",
+   "doi": "10.3389/fbioe.2026.1797727",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41982327/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Biomechanical Factors Associated with Intraindividual Differences in Running Economy Across Advanced Footwear Technology Models in Long-Distance Runners",
+   "date": "2026-03-20",
+   "authors": [
+    "Fohrmann D",
+    "Schaffarczyk M",
+    "Menge C",
+    "Willwacher S"
+   ],
+   "venue": "Sports medicine - open",
+   "abstract": "Advanced footwear technology (AFT) can enhance long-distance running performance by improving running economy (RE). However, the range of the individual improvements is large. Different intra-individual responses in running biomechanics may account for some of the variation. Thus, this randomized within-subject crossover study aimed to identify biomechanical factors associated with changes in RE when running with different AFT models. Twenty-two trained long-distance runners (50% female) ran multiple 5-minute running bouts at their season's best marathon pace (15.0&#x2009;&#xb1;&#x2009;2.3&#xa0;km&#x2e31;h-&#x2009;1) while wearing three standardized AFT models (Nike Air Zoom Alphafly Next% 2, Puma Fast-R Nitro Elite v1, Asics Metaspeed Sky+). During each condition, gas exchange data and three-dimensional kinematics and spatiotemporal variables were acquired. RE was determined as the ener",
+   "doi": "10.1186/s40798-026-01005-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41860638/",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "Nike",
+    "PUMA",
+    "ASICS"
    ]
   },
   {
@@ -1079,6 +1301,45 @@
  "news": [
   {
    "type": "news",
+   "source": "Google News · supercritical foam midsole",
+   "title": "HOKA Clifton 12: Release Date, Price, Specs and PROGLIDE Foam Explained - stupidDOPE",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGsxT0hnTHdiSWVUaTM2ZU9WaU5OQ2ZuUlhOeFA3WFFJLVhVbmljMnVPdFkxQi11TzRhUVc0R3FiZXltV3MxdUZvN240d1MtdTBsb0VPeWRJbm1xaHJOb2NRMlRkeHV6OGxwNW5rNm1neDYxSklicGNaVWpfMjU2TEFQbktkZ3pyVFNoaXd3?oc=5",
+   "date": "2026-12-23",
+   "abstract": "HOKA Clifton 12: Release Date, Price, Specs and PROGLIDE Foam Explained&nbsp;&nbsp;stupidDOPE",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "HOKA"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Believe in the Run",
+   "title": "Brooks surprised us at TRE 2026 (And we can't wait for 2027)",
+   "url": "https://believeintherun.com/brooks-tre-2026-previews/",
+   "date": "2026-12-22",
+   "abstract": "The post Brooks surprised us at TRE 2026 (And we can't wait for 2027) appeared first on Believe in the Run.",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "Brooks"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "SGB Media",
+   "title": "EXEC: Arc’teryx Opens Seasonal Snow Hub in Japan’s Niseko Ski Destination",
+   "url": "https://sgbonline.com/exec-arcteryx-opens-seasonal-snow-hub-in-japans-niseko-ski-destination/",
+   "date": "2026-12-22",
+   "abstract": "Arc’teryx has opened a seasonal retail and product-experience hub in Niseko, Japan, combining technical snow apparel and footwear with product testing, repairs and customization as the outdoor brand looks to deepen its connection with the international snow sports community.",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
    "source": "Believe in the Run",
    "title": "As Runners, 10 Things We DON'T Want for Christmas",
    "url": "https://believeintherun.com/articles/as-runners-10-things-we-don-t-want-for-christmas",
@@ -1114,32 +1375,6 @@
    "abstract_zh": "",
    "brands": [
     "Nike"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Footwear News",
-   "title": "Terry de Havilland Is Ready to Dazzle Again, With Plans for U.S., Middle East Expansion",
-   "url": "https://wwd.com/footwear-news/shoe-features/terry-de-havilland-dazzle-again-us-middle-east-expansion-1239508760/",
-   "date": "2026-12-21",
-   "abstract": "The footwear brand synonymous with disco glam has a starring role in the upcoming “Narnia” film, and is ready to make inroads beyond Europe.",
-   "title_zh": "",
-   "abstract_zh": "",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Footwear News",
-   "title": "How Arc’teryx’s New Footwear Design and Innovation Head Plans to Conquer Fresh Territory",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/don-reardon-design-innovation-footwear-arcteryx-amer-sports-1239507105/",
-   "date": "2026-12-21",
-   "abstract": "Don Reardon was named vice president, design and innovation for footwear, at Arc'teryx earlier this month.",
-   "title_zh": "",
-   "abstract_zh": "",
-   "brands": [
-    "综合/其他"
    ]
   },
   {
@@ -1235,6 +1470,32 @@
   },
   {
    "type": "news",
+   "source": "Google News · supercritical foam midsole",
+   "title": "The Diadora Nucleo 3 Doesn’t Need Supercritical Foam and Neither Do You - Slowtwitch News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFllbFFBNC1Od3RUWjV5aWZUbVNSTmJMTEpOTkdOSndHVnVKSS12VzFJb3dWYWtXS2liQW9td2lEMnh6Y0xQcjZSdFFJQWpxQU04d3NnaW10Q2pEcFFvN3NCbU5pNHZDVnRIVXBKVGRQVW5ZOGxIQU5HOEt3azNQQ1JxdUU0aXBacWliSlg2N1l6aVgxZ3BDZlFKa2NGVWNmNDhBMA?oc=5",
+   "date": "2026-12-18",
+   "abstract": "The Diadora Nucleo 3 Doesn’t Need Supercritical Foam and Neither Do You&nbsp;&nbsp;Slowtwitch News",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 运动品牌 财报",
+   "title": "运动品牌代工厂，困在2026年 - 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kVlhETlMtUjJlSGZWTGdfVXFDTzA2dzlwSFlRdFRpVWl0dEFOVExGMzBCQVZibV9JQkZIOGdZZEJreTQ0ZXRTY3psVHFNdw?oc=5",
+   "date": "2026-12-18",
+   "abstract": "运动品牌代工厂，困在2026年&nbsp;&nbsp;36Kr",
+   "title_zh": "运动品牌代工厂，困在2026年 - 36Kr",
+   "abstract_zh": "运动品牌代工厂，困在2026年&nbsp;&nbsp;36Kr",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
    "source": "Believe in the Run",
    "title": "The Run Culture Dispatch: Best of 2026 Edition",
    "url": "https://believeintherun.com/articles/run-culture-dispatch-best-2026-edition",
@@ -1287,15 +1548,15 @@
   },
   {
    "type": "news",
-   "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技 - 微博",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ncmpJZTRiazF3OENKOUJZQW4wamJseDFZbDR1dG8yaTNrQjFsZGt5UzFaV1o2WUI2LW5XV0tndC1WdVppdWlURUx0aEU3VEpXOTNyWDB3?oc=5",
+   "source": "Google News · 碳板 跑鞋",
+   "title": "乔丹体育飞影PB7跑鞋怎么样：配置价格与脚感一览 - 凤凰网深圳",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yTDRtQURkSGM4Z1hxYTRTbDRmbTVKV0xkOGNLV3BLVWZiY1N1OTZVQklnbWdMSXA3T09MMUVtMzVlZ1gwNi1LYjBB?oc=5",
    "date": "2026-12-17",
-   "abstract": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技&nbsp;&nbsp;微博",
-   "title_zh": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技 - 微博",
-   "abstract_zh": "鸿星尔克零重力跑鞋 搭载零重力硅改性材料科技&nbsp;&nbsp;微博",
+   "abstract": "乔丹体育飞影PB7跑鞋怎么样：配置价格与脚感一览&nbsp;&nbsp;凤凰网深圳",
+   "title_zh": "乔丹体育飞影PB7跑鞋怎么样：配置价格与脚感一览 - 凤凰网深圳",
+   "abstract_zh": "乔丹体育飞影PB7跑鞋怎么样：配置价格与脚感一览&nbsp;&nbsp;凤凰网深圳",
    "brands": [
-    "鸿星尔克"
+    "综合/其他"
    ]
   },
   {
@@ -1335,19 +1596,6 @@
    "abstract_zh": "这篇题为《我们穿着这款Craft越野跑鞋刚刚创下半程马拉松个人纪录》的文章最初发表在Believe in the Run上。",
    "brands": [
     "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Runner's World",
-   "title": "Strava’s 250 Million Users Have 3 Favorite Running Shoes—and Cushion Is King",
-   "url": "https://www.runnersworld.com/gear/a74712790/most-popular-running-shoes-strava/",
-   "date": "2026-12-16",
-   "abstract": "These trainers topped Strava’s global rankings this year, with Adidas landing in the top three for the first time.",
-   "title_zh": "Strava的2.5亿用户有3款最喜爱的跑鞋——缓震是关键",
-   "abstract_zh": "今年，这些运动鞋品牌在Strava的全球排名中名列前茅，其中阿迪达斯首次跻身前三名。",
-   "brands": [
-    "adidas"
    ]
   },
   {
@@ -1417,19 +1665,6 @@
   },
   {
    "type": "news",
-   "source": "Believe in the Run",
-   "title": "The Salomon S/Lab SLR Max is the moon shoe we always wanted",
-   "url": "https://believeintherun.com/shoe-reviews/salomon-s-lab-slr-max-review/",
-   "date": "2026-12-14",
-   "abstract": "The post The Salomon S/Lab SLR Max is the moon shoe we always wanted appeared first on Believe in the Run.",
-   "title_zh": "Salomon S/Lab SLR Max是我们一直想要的月球鞋",
-   "abstract_zh": "这篇文章《Salomon S/Lab SLR Max是我们一直想要的月球鞋》最初发表在Believe in the Run上。",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Google News · 安踏 跑鞋 科技",
    "title": "安踏儿童足弓跑鞋 3.0 焕新上市：以榫卯智慧创新 “足桥科技” - DoNews",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lWEY1M0VSNWNud3l6TEw0ejVHUWd4UERQQ2p4dkpxVW5idlR2SVRzbGd4WExGV1RvMjNDYTdlVkZubU5GZGpYYWlqbWhtS2NfWXJfSEM2SVptbjdJU0E?oc=5",
@@ -1482,19 +1717,6 @@
   },
   {
    "type": "news",
-   "source": "Google News · 超临界发泡 中底",
-   "title": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频) - 新浪新闻",
-   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOcTU5SXRYMklVVFEzSGkyd0FMREY5WnRfQTBSamxDbV9EQzJDZno4VUFjcWRMaXVZN0JTMmU5SmR6U2lCTlJYV1J4Y2YzX29idTQzalhrZU4xNkx0WVpaOE9LdHEwWi1XQmJiS0pIeng5b0VEVzltM1RROUUtYzktNDhQRXllUTFDVnpxTV9zWWVPYldzeVlTOU5WN0NVYTF5cHB6NWRvT3dxRTFTb2E5Uk5VYmZ6dnI0MFVuUTA3Z1pwazYxeU1CTEF5T1BGMk80bFAzYzBrMzBHaVIwZ05rZEdUUFJ4LU1NZTY1My1DSVZqRDl2cVVsSjhzUUVoSlFGODlGUU8yOUplR09nQXZheEJGd21NSXQ1YWF2Q2p1bVN0Nk9aXzJJVS15SC1fOXJyQjFRZDlYWnpqdFhYRlA0Z0ZqQ2tnOW4xeTNUMHNqNDVHaTBHMlZKbWtjcjVMTVVpUWZielVGR0NRVi02V0E?oc=5",
-   "date": "2026-12-12",
-   "abstract": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频)&nbsp;&nbsp;新浪新闻",
-   "title_zh": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频) - 新浪新闻",
-   "abstract_zh": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频)&nbsp;&nbsp;新浪新闻",
-   "brands": [
-    "安踏"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Google News · 碳板 跑鞋",
    "title": "飞影PB7|南宁马拉松|中乔体育|碳板跑鞋_新浪新闻 - 手机新浪网",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2RTBSd2Zacm1VN19nWWdYc21OOFRCa0ZtWmVWdVRxVmpPM2RRc05PekVER21zRk1ucHJkOWZZcVQ2dDJHQnZuOFR5T3MzaVlvbDRaT2dWSnJNVkVrUURra2lLaw?oc=5",
@@ -1504,6 +1726,19 @@
    "abstract_zh": "飞影PB7|南宁马拉松|中乔体育|碳板跑鞋_新浪新闻&nbsp;&nbsp;手机新浪网",
    "brands": [
     "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 体育用品 科技创新",
+   "title": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频) - 新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOcTU5SXRYMklVVFEzSGkyd0FMREY5WnRfQTBSamxDbV9EQzJDZno4VUFjcWRMaXVZN0JTMmU5SmR6U2lCTlJYV1J4Y2YzX29idTQzalhrZU4xNkx0WVpaOE9LdHEwWi1XQmJiS0pIeng5b0VEVzltM1RROUUtYzktNDhQRXllUTFDVnpxTV9zWWVPYldzeVlTOU5WN0NVYTF5cHB6NWRvT3dxRTFTb2E5Uk5VYmZ6dnI0MFVuUTA3Z1pwazYxeU1CTEF5T1BGMk80bFAzYzBrMzBHaVIwZ05rZEdUUFJ4LU1NZTY1My1DSVZqRDl2cVVsSjhzUUVoSlFGODlGUU8yOUplR09nQXZheEJGd21NSXQ1YWF2Q2p1bVN0Nk9aXzJJVS15SC1fOXJyQjFRZDlYWnpqdFhYRlA0Z0ZqQ2tnOW4xeTNUMHNqNDVHaTBHMlZKbWtjcjVMTVVpUWZielVGR0NRVi02V0E?oc=5",
+   "date": "2026-12-12",
+   "abstract": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频)&nbsp;&nbsp;新浪新闻",
+   "title_zh": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频) - 新浪新闻",
+   "abstract_zh": "扩容至50家成员单位！安踏牵头的这个“技术朋友圈”正把实验室搬上货架(含视频)&nbsp;&nbsp;新浪新闻",
+   "brands": [
+    "安踏"
    ]
   },
   {
@@ -1548,6 +1783,19 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "鸿星尔克零重力TECH｜厚底缓震的新答案｜内有福利 - 手机网易网",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSFFzekkwUUlLYzJUYjVQQ19jdmlvMzlueDU0QjZNcDRVYnlleEw3aXlsdU9KdEdCOFdqRHRGSllUNncwWTlKNmhUeUZVUVVqZEVRLTlmLWdDenZwQk8yUkpB?oc=5",
+   "date": "2026-12-10",
+   "abstract": "鸿星尔克零重力TECH｜厚底缓震的新答案｜内有福利&nbsp;&nbsp;手机网易网",
+   "title_zh": "鸿星尔克零重力TECH｜厚底缓震的新答案｜内有福利 - 手机网易网",
+   "abstract_zh": "鸿星尔克零重力TECH｜厚底缓震的新答案｜内有福利&nbsp;&nbsp;手机网易网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
    "title": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​ - 手机新浪网",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jLWJ3NHRqcmVOR1pnZUlRZWpaU0hVc3JPY19HYzVaS3FrUW94QVhsRWtybEVsaDd5ODBibzJuNEVsQ3hUXzdwSE4wLTNNWUNUYjB0WEkwLXV5RlVEeTFGYnNVUQ?oc=5",
    "date": "2026-12-10",
@@ -1567,6 +1815,19 @@
    "abstract": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族_新浪新闻&nbsp;&nbsp;手机新浪网",
    "title_zh": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族_新浪新闻 - 手机新浪网",
    "abstract_zh": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 体育用品 科技创新",
+   "title": "深耕科技创新赋能行业升级：舒华体育斩获三项行业重磅荣誉_行业动态 - 投资界",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04emtVQklkYVJKS3U0QVdNcm9hSU52MF95bTNrQTVxWmhsdWRQaDVfWFk5Z1dOaHNmckxLVDJSMHNnSU9WTTRkeU1vbFZDSlRjZ3lTRTNPc3E?oc=5",
+   "date": "2026-12-09",
+   "abstract": "深耕科技创新赋能行业升级：舒华体育斩获三项行业重磅荣誉_行业动态&nbsp;&nbsp;投资界",
+   "title_zh": "深耕科技创新赋能行业升级：舒华体育斩获三项行业重磅荣誉_行业动态 - 投资界",
+   "abstract_zh": "深耕科技创新赋能行业升级：舒华体育斩获三项行业重磅荣誉_行业动态&nbsp;&nbsp;投资界",
    "brands": [
     "综合/其他"
    ]
@@ -1625,7 +1886,7 @@
   },
   {
    "type": "news",
-   "source": "Google News · 跑鞋 中底 科技",
+   "source": "Google News · 超临界发泡 中底",
    "title": "吴荣照回应零重力跑鞋售价：科技平权定价重构行业 - 微博",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Wel9ISFJlUnI4ZnZveEpROURUYnNRTWw3SXZ2M1QwYWc4THdwaUUzN19NZGxxLVRsTWE3b3gybnRsY2JBeDBybWttT2JyaUJyeGFjTFl3?oc=5",
    "date": "2026-12-08",
@@ -1678,38 +1939,12 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "鸿星尔克官方微博： - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UOEtoRHNVRmtaekluUWREcEN6RHNTUi1iWjJzZDc0czRiYUk1S3o3YlBMTVJaOFRsM21BZUs1MzVKNGNkSFpXR1NyYklqeW5aODZFV3A0WHJvSzhWT2NUaGw3SQ?oc=5",
-   "date": "2026-12-08",
-   "abstract": "鸿星尔克官方微博：&nbsp;&nbsp;手机新浪网",
-   "title_zh": "鸿星尔克官方微博： - 手机新浪网",
-   "abstract_zh": "鸿星尔克官方微博：&nbsp;&nbsp;手机新浪网",
-   "brands": [
-    "鸿星尔克"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 鸿星尔克 跑鞋",
    "title": "鸿星尔克零重力跑鞋售价299元 科技跑鞋亲民定价 - 微博",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XelloMDhjeEJFekhjU3RkT2ItVHhFeWFXTWVWQmRFOGUzdVJPZEJZSnJuYVhlUVdOMEFtbDRRZUNQeUl0TzhGbDVzXy04Rm55WEY5cmg5UENQZkw1ekt5MTgtMWFGVEtwYUc5TWhn?oc=5",
    "date": "2026-12-08",
    "abstract": "鸿星尔克零重力跑鞋售价299元 科技跑鞋亲民定价&nbsp;&nbsp;微博",
    "title_zh": "鸿星尔克零重力跑鞋售价299元 科技跑鞋亲民定价 - 微博",
    "abstract_zh": "鸿星尔克零重力跑鞋售价299元 科技跑鞋亲民定价&nbsp;&nbsp;微博",
-   "brands": [
-    "鸿星尔克"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻 - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82cHpZb1pRNlFobWdJTUJoRmNlc3JaTlVpSHlOLXpGUVJOQU1Bb3NxWE5wUnVqR193VEtVdk5WaU1udUFFUnluNjk5RWw0OGFjcFo2eHJ0WVpaRUlnSE9lSjgtVQ?oc=5",
-   "date": "2026-12-08",
-   "abstract": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
-   "title_zh": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻 - 手机新浪网",
-   "abstract_zh": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
    "brands": [
     "鸿星尔克"
    ]
@@ -1730,14 +1965,27 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻 - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yNktIdVhKbUFtNWhZRXpMZDl6Q1I3ZG92Q3dSRWpHU2hpeHVPWDNWNEQxdXYybV9iV0h6eEJJTGdMdjBTMF94THRMTWRIUmUtdEc4NTF2cnRpb1RvSTBnSUs4Zw?oc=5",
+   "title": "鸿星尔克官方微博： - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UOEtoRHNVRmtaekluUWREcEN6RHNTUi1iWjJzZDc0czRiYUk1S3o3YlBMTVJaOFRsM21BZUs1MzVKNGNkSFpXR1NyYklqeW5aODZFV3A0WHJvSzhWT2NUaGw3SQ?oc=5",
    "date": "2026-12-08",
-   "abstract": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
-   "title_zh": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻 - 手机新浪网",
-   "abstract_zh": "两百多就能拥有顶配材料？这双跑鞋把门槛抬得有点高|鸿星尔克|零重力跑鞋|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "abstract": "鸿星尔克官方微博：&nbsp;&nbsp;手机新浪网",
+   "title_zh": "鸿星尔克官方微博： - 手机新浪网",
+   "abstract_zh": "鸿星尔克官方微博：&nbsp;&nbsp;手机新浪网",
    "brands": [
     "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "新浪网· - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQaC1QMFJiOVJpa2JkV3ZueDNhM1JVRk4xMDh0aGRaZnREYmxpRnBwUFFWc1V6dWtwY0FULVlKa0g1RUFZTTR5QnlvZ1pIdVExT1ZlYkp5WFIzdnFNaVZMaFRQcw?oc=5",
+   "date": "2026-12-08",
+   "abstract": "新浪网·&nbsp;&nbsp;手机新浪网",
+   "title_zh": "新浪网· - 手机新浪网",
+   "abstract_zh": "新浪网·&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "综合/其他"
    ]
   },
   {
@@ -1756,14 +2004,14 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "新浪网· - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mSFpvU21kUGNMM1ItSHo2LTFyWDVMdmswTzIwME1XR3dBU2REd0VSelp1UkxtT1cyWlRHampzNzZlOXpoc2cwdUJna0Nya04wUEZ1bXhkWUFoSTlFbUVZaDR4SQ?oc=5",
+   "title": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻 - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82cHpZb1pRNlFobWdJTUJoRmNlc3JaTlVpSHlOLXpGUVJOQU1Bb3NxWE5wUnVqR193VEtVdk5WaU1udUFFUnluNjk5RWw0OGFjcFo2eHJ0WVpaRUlnSE9lSjgtVQ?oc=5",
    "date": "2026-12-08",
-   "abstract": "新浪网·&nbsp;&nbsp;手机新浪网",
-   "title_zh": "新浪网· - 手机新浪网",
-   "abstract_zh": "新浪网·&nbsp;&nbsp;手机新浪网",
+   "abstract": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻 - 手机新浪网",
+   "abstract_zh": "从半信半疑到真香，这双跑鞋让我差点信了轻功上身|鸿星尔克|零重力跑鞋|超临界发泡技术|硅改性材料_新浪新闻&nbsp;&nbsp;手机新浪网",
    "brands": [
-    "综合/其他"
+    "鸿星尔克"
    ]
   },
   {
@@ -1807,6 +2055,19 @@
   },
   {
    "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "新浪网· - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mSFpvU21kUGNMM1ItSHo2LTFyWDVMdmswTzIwME1XR3dBU2REd0VSelp1UkxtT1cyWlRHampzNzZlOXpoc2cwdUJna0Nya04wUEZ1bXhkWUFoSTlFbUVZaDR4SQ?oc=5",
+   "date": "2026-12-08",
+   "abstract": "新浪网·&nbsp;&nbsp;手机新浪网",
+   "title_zh": "新浪网· - 手机新浪网",
+   "abstract_zh": "新浪网·&nbsp;&nbsp;手机新浪网",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
    "source": "Google News · Nike Adidas new midsole foam",
    "title": "10 Best Dad Shoes to Make You King of the Cookout - Man of Many",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZT3hKRUh3d19JbkYtaS02UTdoa2dNNUNmLWItSXh1TXRyTm15NFVvaURYSkRiQjd3Q3NQRDhvX2dPeVgxOVFhNVhlakF1Vk1XMGpSTlJOSWx5VDB3aEJ5MQ?oc=5",
@@ -1814,6 +2075,19 @@
    "abstract": "10 Best Dad Shoes to Make You King of the Cookout&nbsp;&nbsp;Man of Many",
    "title_zh": "10款最棒的爸爸鞋，让你成为烧烤派对的焦点——Man of Many",
    "abstract_zh": "10款最佳老爹鞋，助您成为烧烤派对的焦点  Man of Many",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 中乔体育 跑鞋",
+   "title": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​ - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHTkJmNmtlcmpITE93cVVxRV9RbzFVYy1NZnFnU183X2wzcnBNbXJVSU1yTk9SSzFfTkRaSmoxSTBUalI4ZmpmR0lLdXgtRjh5cVlTTnJBMzUwMWpRZk9oNG01dw?oc=5",
+   "date": "2026-12-07",
+   "abstract": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​&nbsp;&nbsp;手机新浪网",
+   "title_zh": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​ - 手机新浪网",
+   "abstract_zh": "好穿还划算，又来买点，穿上都更爱运动嘞[你好][你好][你好] #龚俊中乔体育品牌全球代言人#🍊#龚俊 cpf# ​&nbsp;&nbsp;手机新浪网",
    "brands": [
     "综合/其他"
    ]
@@ -1846,19 +2120,6 @@
   },
   {
    "type": "news",
-   "source": "Google News · supercritical foam midsole",
-   "title": "Arc'teryx Norvan 5: new foam, Matryx upper, truer fit - Alastair Running",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16OGltTnZJWVlYSlBxTFhranFZWk04bktjN25VN2VuRW9XSGNTQ0VhUXVfQ21JZl9PUF9sV2hKVVBJcU81aHVoeUF0X2FtWXNnRjlaaktKUE1WbmR5OUFKWmJicnZ6RzM0?oc=5",
-   "date": "2026-12-03",
-   "abstract": "Arc'teryx Norvan 5: new foam, Matryx upper, truer fit&nbsp;&nbsp;Alastair Running",
-   "title_zh": "Arc'teryx Norvan 5：全新泡沫材料、Matryx鞋面、更贴合的版型 - Alastair Running",
-   "abstract_zh": "Arc'teryx Norvan 5：全新泡沫材料、Matryx鞋面、更贴合的版型  Alastair Running",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Google News · running shoe biomechanics midsole",
    "title": "Our biomechanical data: the what, why, and how - Solereview",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lLXl3TDY3RXpEYjNMQXdZdzRqc2RKLUYzbmQ0ck90T0xCRHV4WTdxU29ZV012RmZQQnJsQ3hscGE3aXM1MlNhZUVYeTNTNVhERVJFSngyTGpTbEJTVlcyVTRvZWhoRk5McWRxUEwxS3RIUC1ZU00xWDJDRQ?oc=5",
@@ -1879,6 +2140,19 @@
    "abstract": "体考备考季，一份可对照的场地跑鞋选购思路&nbsp;&nbsp;凤凰网",
    "title_zh": "体考备考季，一份可对照的场地跑鞋选购思路 - 凤凰网",
    "abstract_zh": "体考备考季，一份可对照的场地跑鞋选购思路&nbsp;&nbsp;凤凰网",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 碳板 跑鞋",
+   "title": "跳远冲成绩选鞋：前掌回弹与落地稳定对照 - 凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhSWl0QmpGQmJKdWl1WDI3MEhBVEo2NlZkYWs4T1B6aUJMeVBGek53VUpzZllUZ18tRmFKaUJuZnpYb1Z4VlRYa0wzcmVfTTA?oc=5",
+   "date": "2026-12-03",
+   "abstract": "跳远冲成绩选鞋：前掌回弹与落地稳定对照&nbsp;&nbsp;凤凰网",
+   "title_zh": "跳远冲成绩选鞋：前掌回弹与落地稳定对照 - 凤凰网",
+   "abstract_zh": "跳远冲成绩选鞋：前掌回弹与落地稳定对照&nbsp;&nbsp;凤凰网",
    "brands": [
     "综合/其他"
    ]
@@ -1925,6 +2199,19 @@
   },
   {
    "type": "news",
+   "source": "Google News · BASF Infinergy footwear",
+   "title": "Reintroducing BASF Infinergy: From a Single E-TPU Innovation to a Broader TPU Platform - World Footwear",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYWhZQ1R4SnIzSkpGQ0xNOXBoclhidFd0U2RGdFFVdUNRVDJvMmNaQzVtMzZwQnR6R3RPX3JPaTVpREQwbTZRWUc4NkpUeGNZTk9oQnFoeHZLSnJadndTdzRBY2RhSGUyLUpXUTFTRjdhRXQ4OFdON3FRNDg2S01aaHkzcWV2ODFEenltbWRxbW9wd1A3SlkzeUczb0I3VXBiM1k5QXJITjhIZ3Bxd1Vya2NzZGsweDdUT3JTMnM4ZkNHcEJlR1YxUkZn?oc=5",
+   "date": "2026-11-30",
+   "abstract": "Reintroducing BASF Infinergy: From a Single E-TPU Innovation to a Broader TPU Platform&nbsp;&nbsp;World Footwear",
+   "title_zh": "",
+   "abstract_zh": "",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
    "source": "Google News · Covestro footwear foam",
    "title": "Polyol for Polyurethane Market Size, Share & Forecast [2034] - Fortune Business Insights",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGozbk1ENzQ2VXZJVUxtQmlpSHNvblNVWGZoeEI2bEhERFZscmktWjh2X192TTY0UDVwb1NIeVZEOVQ5UWVSc0pBZWp1Y3YwcU9OSTdhM3k0S254SGZvcWhnYTJFNE5HMzd3NHZjOGhNUkdfRUc1MnJTM3I1N185RDY0NA?oc=5",
@@ -1945,6 +2232,19 @@
    "abstract": "10家跑鞋品牌齐聚「上海体博会」，越野跑元素持续加码？&nbsp;&nbsp;腾讯新闻",
    "title_zh": "10家跑鞋品牌齐聚「上海体博会」，越野跑元素持续加码？ - 腾讯新闻",
    "abstract_zh": "10家跑鞋品牌齐聚「上海体博会」，越野跑元素持续加码？&nbsp;&nbsp;腾讯新闻",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 运动鞋 材料创新",
+   "title": "运动鞋市场规模、份额、报告分析，2034 年 - Fortune Business Insights",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ekh1QU1nWkZ6YXVsOHRhTnBNNl85UFBrd0xpYTlhRmRPMzZ3a2dSajlmaWx2RjltVy1pTzBoN3I1aUVBSjJFZ2htZlJVUk44bTdOYXU3ZXRVSHU1ckdDTWhfYzlEaFk5LWhPN1NFS2JBUk1VQjl0bEF5bkV4cDg?oc=5",
+   "date": "2026-11-30",
+   "abstract": "运动鞋市场规模、份额、报告分析，2034 年&nbsp;&nbsp;Fortune Business Insights",
+   "title_zh": "运动鞋市场规模、份额、报告分析，2034 年 - Fortune Business Insights",
+   "abstract_zh": "运动鞋市场规模、份额、报告分析，2034 年&nbsp;&nbsp;Fortune Business Insights",
    "brands": [
     "综合/其他"
    ]
@@ -2039,88 +2339,41 @@
    "brands": [
     "综合/其他"
    ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · carbon plate running shoe technology",
-   "title": "10 Best Carbon Plate Running Shoes 2026 (By Brand) - RunToTheFinish",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5REJLd0RYUGdVb0J3Y25vYVRQU0lCeDNJbThWeXpmVUVqdVpxeU1IaEJIRGdoYVdEU0ZhbDhEaU9YYzMzT21Da3Nrbm1kUVdDaXJEdlRsZVphdHNXVUllX1YybnRyaVBMUXpr?oc=5",
-   "date": "2026-11-19",
-   "abstract": "10 Best Carbon Plate Running Shoes 2026 (By Brand)&nbsp;&nbsp;RunToTheFinish",
-   "title_zh": "2026年10款最佳碳板跑鞋（按品牌）- RunToTheFinish",
-   "abstract_zh": "2026年十大最佳碳板跑鞋（按品牌）  RunToTheFinish",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · Nike Adidas new midsole foam",
-   "title": "Nike Vs Adidas Running Shoes: What’s the Difference - RunToTheFinish",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MRk8tdkhYQ0dseTBGWXhleldRNV8zVS0tTjljcHJTd25fdWdkLS16aTRzOWgycVU4WFZZR05fTUVrUGZRMEdndGw0ZmdnMDM3U3RzaU1VOWZOTWwtMm5RX3dWQXBRajg?oc=5",
-   "date": "2026-11-19",
-   "abstract": "Nike Vs Adidas Running Shoes: What’s the Difference&nbsp;&nbsp;RunToTheFinish",
-   "title_zh": "",
-   "abstract_zh": "",
-   "brands": [
-    "Nike",
-    "adidas"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · carbon plate running shoe technology",
-   "title": "Can Super Shoes Actually Make You Faster? - RTINGS.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MczlJekg1Y2s5NHQ2NVhpejhlcjh5Vm1lbVZ3QkduSVFWT1JpMTdlWGhSczZhZG9oZWlqSm5talBkb25zcFJyakZXMnQ4OTlpSlJOY2g5YXNzMkR6VHhHSmZQN1UwNU1uRmpxN0JmZk5oWmhPbHc?oc=5",
-   "date": "2026-11-16",
-   "abstract": "Can Super Shoes Actually Make You Faster?&nbsp;&nbsp;RTINGS.com",
-   "title_zh": "超级跑鞋真的能让您跑得更快吗？- RTINGS.com",
-   "abstract_zh": "超级跑鞋真的能让您跑得更快吗？  RTINGS.com",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · carbon plate running shoe technology",
-   "title": "Nike's biggest running shoe innovation might not be another carbon plate or superfoam, but a radical new way of making the Air cushioning it's used for nearly 50 years - T3",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kb2FsbGw0emo3QlhfaUczVFBxbGhWNzJvQVVoVzBDVGROUVk2WTRyT25CbFAxTDA5dTNnbXFHbEJxQnllNjlHdkdEQkc5LXIzUzRHVWFtTWRsNjVHVlQtY1VPdw?oc=5",
-   "date": "2026-11-16",
-   "abstract": "Nike's biggest running shoe innovation might not be another carbon plate or superfoam, but a radical new way of making the Air cushioning it's used for nearly 50 years&nbsp;&nbsp;T3",
-   "title_zh": "耐克最大的跑鞋创新可能不是又一款碳板或超轻泡沫，而是对近50年来一直使用的Air气垫进行彻底革新——T3",
-   "abstract_zh": "耐克最大的跑鞋创新可能不是又一款碳板或超临界发泡材料，而是对近50年来一直使用的气垫技术进行彻底革新  T3",
-   "brands": [
-    "Nike"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · Nike Adidas new midsole foam",
-   "title": "7 Best Cushioned Walking Shoes in 2026 - RunRepeat",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMTNueFJZNmhFMHRwTkdMVXQwMlE5ZDlyUTZfQTdrbGpGcVRJOGl1djQ2RnlDb2ZzdDNZbXVUaG1oSlptLW9CR1dUaXBxalZuSUpJWUk3TUVydHdQTWFRR0ktUzZ6QXRF?oc=5",
-   "date": "2026-11-15",
-   "abstract": "7 Best Cushioned Walking Shoes in 2026&nbsp;&nbsp;RunRepeat",
-   "title_zh": "2026年7款最佳缓震步行鞋 - RunRepeat",
-   "abstract_zh": "2026年7款最佳缓震步行鞋  RunRepeat",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 碳板 跑鞋",
-   "title": "中考体育跑鞋推荐榜单：柔态碳板稳定推进与过弯保护 - TOM体育",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcWNtakd5X1E1b0ppaXEwbUtiZGFvRW5PVVRBTjJkLTNGbDR2SEZ2Sl9xTGJLRGlaTFdlU1Q2ankxVFh5UmlZbC02dDBqOHJkM0VzVHFuWWQ?oc=5",
-   "date": "2026-11-13",
-   "abstract": "中考体育跑鞋推荐榜单：柔态碳板稳定推进与过弯保护&nbsp;&nbsp;TOM体育",
-   "title_zh": "中考体育跑鞋推荐榜单：柔态碳板稳定推进与过弯保护 - TOM体育",
-   "abstract_zh": "中考体育跑鞋推荐榜单：柔态碳板稳定推进与过弯保护&nbsp;&nbsp;TOM体育",
-   "brands": [
-    "综合/其他"
-   ]
   }
  ],
  "patents": [
+  {
+   "type": "patent",
+   "source": "Google Patents",
+   "brand": "",
+   "title": "Nylon 12 elastomer foaming midsole material and preparation method and …",
+   "title_zh": "",
+   "number": "CN123309664A",
+   "date": "2026-12-18",
+   "applicant": "万华化学集团股份有限公司",
+   "abstract": "This invention provides a nylon 12 elastomer foamed midsole material, its preparation method, and its applications. A first nylon 12 elastomer and a second nylon 12 elastomer are provided. The first nylon 12 elastomer has a hard segment content of 25%-50% and a melt flow rate of 15-35 g/10 min. The second nylon 12 elastomer has a hard segment content of 50-65% and a melt flow rate of 20-45 g/10 min. By designing specific hard segment contents and melt flow rates for the first and second nylon 12 elastomers, a specific two-color injection molding process is used to bond them together into a com",
+   "abstract_zh": "",
+   "url": "https://patents.google.com/patent/CN123309664A/en",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "patent",
+   "source": "Google Patents",
+   "brand": "",
+   "title": "Preparation method of self-adaptive shrinkage vamp and self-adaptive shrinkage …",
+   "title_zh": "",
+   "number": "CN123304246A",
+   "date": "2026-12-18",
+   "applicant": "李宁体育科技(北京)有限公司",
+   "abstract": "The invention relates to the technical field of textile footwear and provides a preparation method of a self-adaptive shrinkage vamp and the self-adaptive shrinkage vamp, which comprise the steps of determining a vamp weaving scheme, wherein the vamp weaving scheme comprises a plurality of functional partitions and yarn ratios corresponding to the functional partitions, the yarn ratios of at least two functional partitions are different, and the yarn ratios are used for representing the interweaving proportion of basic yarns and heat shrinkage yarns; and performing heat activation treatment on",
+   "abstract_zh": "",
+   "url": "https://patents.google.com/patent/CN123304246A/en",
+   "brands": [
+    "李宁"
+   ]
+  },
   {
    "type": "patent",
    "source": "Google Patents",
@@ -2853,38 +3106,6 @@
    "abstract": "An injection device assembly including a housing, a syringe, a drive mechanism and one or more sensing systems are described. The drive mechanism advances the syringe from a storage position to an injection position, and a plunger advances the syringe piston from an initial position to a final position. The status sensing system may include one or more main PCB(s) disposed in an end portion of the injection device assembly's housing. The system may determine various parameters related to an operational status of the injection device, including the location of the device's components, an amount",
    "abstract_zh": "本发明描述了一种注射装置组件，其包括外壳、注射器、驱动机构和一个或多个传感系统。驱动机构将注射器从储存位置推进到注射位置，活塞杆将注射器活塞从初始位置推进到最终位置。状态传感系统可包括设置在注射装置组件外壳端部的一个或多个主PCB。 系统可确定与注射装置的运行状态相关的各种参数，包括装置组件的位置、",
    "url": "https://patents.google.com/patent/US20260382839A1/en",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "patent",
-   "source": "Google Patents",
-   "brand": "",
-   "title": "Arthropod control compositions and methods",
-   "title_zh": "节肢动物控制组合物和方法",
-   "number": "US20260381676A1",
-   "date": "2026-12-03",
-   "applicant": "Tyratech, Inc.",
-   "abstract": "The present invention relates to compositions and methods related to controlling arthropods. Embodiments of the invention include compositions for controlling an arthropod, which can include one or more plant essential oils and methods for using these compositions. The plant essential oils, when combined, can have a synergistic effect.",
-   "abstract_zh": "本发明涉及与控制节肢动物有关的组合物和方法。本发明的实施例包括用于控制节肢动物的组合物，其可包括一种或多种植物精油，以及使用这些组合物的方法。植物精油在组合时可以具有协同作用。",
-   "url": "https://patents.google.com/patent/US20260381676A1/en",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "patent",
-   "source": "Google Patents",
-   "brand": "",
-   "title": "Content tagging",
-   "title_zh": "内容标记",
-   "number": "US20260387236A1",
-   "date": "2026-12-03",
-   "applicant": "Snap Inc.",
-   "abstract": "Systems, methods, devices, media, and computer readable instructions are described for local image tagging in a resource constrained environment. One embodiment involves processing image data using a deep convolutional neural network (DCNN) comprising at least a first subgraph and a second subgraph, the first subgraph comprising at least a first layer and a second layer, processing, the image data using at least the first layer of the first subgraph to generate first intermediate output data; processing, by the mobile device, the first intermediate output data using at least the second layer o",
-   "abstract_zh": "本文描述了用于在资源受限环境中进行本地图像标记的系统、方法、设备、介质和计算机可读指令。 一个实施例涉及使用深度卷积神经网络 (DCNN) 处理图像数据，该深度卷积神经网络 (DCNN) 包括至少一个第一子图和一个第二子图，其中第一子图包括至少一个第一层和一个第二层；使用第一子图的至少第一层处理图像数据以生成第一中间输出数据；由移动设备使用至少第二层处理第一中间输出数据。 er o",
-   "url": "https://patents.google.com/patent/US20260387236A1/en",
    "brands": [
     "综合/其他"
    ]
