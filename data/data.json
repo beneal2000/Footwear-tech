@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:55+00:00",
+ "updated_at": "2026-12-26T03:48+00:00",
  "papers": [
   {
    "type": "paper",
@@ -235,28 +235,6 @@
   },
   {
    "type": "paper",
-   "source": "PubMed",
-   "tag": "后跟 / 稳定性",
-   "title": "The role of in-shoe orthotics for the prevention and treatment of Achilles tendinopathy: A systematic review and meta-analysis",
-   "date": "2026-11-24",
-   "authors": [
-    "Norrish CHT",
-    "Abrar M",
-    "Wasan DS",
-    "Turner SF"
-   ],
-   "venue": "Foot (Edinburgh, Scotland)",
-   "abstract": "This systematic review and meta-analysis investigated the role of in-shoe orthotics in both preventing and treating Achilles tendinopathy (AT). Midfoot instability, commonly linked to a medial deviation of the subtalar joint axis, may increase the load on the Achilles tendon during heel lift, potentially contributing to the development of AT. In-shoe orthotics aim to stabilise the midfoot and provide a mechanical advantage through heel elevation, which may reduce strain on the tendon. The study adhered to PRISMA guidelines, and risk of bias was assessed using the Newcastle-Ottawa scale or the Cochrane RoB2 tool for randomised trials. Two main outcomes were evaluated: the incidence of AT in at-risk populations (prevention arm) and the effectiveness of orthotics in improving symptoms in those with established AT (treatment arm). Log Odds Ratios (OR) and Standardised Mean Differences (SMD) ",
-   "doi": "10.1016/j.foot.2026.102313",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43077772/",
-   "title_zh": "鞋内矫形器在预防和治疗跟腱病中的作用：系统综述和荟萃分析",
-   "abstract_zh": "这项系统综述和荟萃分析研究了鞋内矫形器在预防和治疗跟腱病（AT）方面的作用。中足不稳通常与距下关节轴的内侧偏离有关，这可能会增加跟腱在提踵时的负荷，从而可能导致跟腱病（AT）的发生。 鞋内矫形器的目的是稳定中足，并通过抬高脚跟提供机械优势，从而减轻肌腱的压力。该研究遵循了PRISMA指南，并使用纽卡斯尔-渥太华量表或Cochrane RoB2工具对随机对照试验的偏倚风险进行了评估。 评估了两项主要结局：高危人群中AT的发生率（预防组）以及矫形器在改善确诊AT患者症状方面的有效性（治疗组）。对数优势比（OR）和标准化均值差异（SMD）",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "paper",
    "source": "OpenAlex",
    "tag": "后跟 / 稳定性",
    "title": "Biomechanical Correlates of Soccer-Related Lower-Extremity Injury Vulnerability with Foot–Ankle and Footwear–Surface Implications: Biomechanical Correlates of Soccer Injury Vulnerability",
@@ -376,28 +354,6 @@
    "url": "https://doi.org/10.1152/japplphysiol.90273.2026",
    "title_zh": "表面刚度和跳跃频率对人体跳跃代谢成本和生物力学的相互作用",
    "abstract_zh": "使用串联式被动弹性装置（如地面和鞋子）可以降低弹跳步态（如跑步和跳跃）的代谢成本。代谢成本的这些降低可能是由于使用较不刚硬的地面或鞋履时，腿部刚度和地面接触时间增加所致。我们研究了表面刚度的变化如何影响不同频率下跳跃的代谢成本和生物力学。 由于跳跃频率的变化会导致腿部刚度和地面接触时间的变化，我们假设在弹性表面上跳跃的代谢消耗",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "paper",
-   "source": "PubMed",
-   "tag": "后跟 / 稳定性",
-   "title": "Effects of footwear type and stair riser height on ankle inversion proprioception during stair descent in healthy young females",
-   "date": "2026-10-20",
-   "authors": [
-    "Chen Y",
-    "Cao J",
-    "Lyu M",
-    "Xu C"
-   ],
-   "venue": "Frontiers in bioengineering and biotechnology",
-   "abstract": "To investigate ankle inversion proprioception during stair descent in healthy young females under two footwear conditions and at two riser heights. Eighteen healthy young females participated. Ankle inversion proprioception was assessed using the Ankle Inversion Discrimination Apparatus for Landing (AIDAL) during stair descent while wearing flat shoes (FS) and high heel shoes (HHS) at stair riser heights of 15 cm and 30 cm. Receiver operating characteristic (ROC) curves were plotted, and the area under the ROC curve (AUC) was calculated as the ankle proprioception score. A two-way analysis of variance (ANOVA) was employed to examine the effects of riser height and footwear type on ankle inversion proprioception. A two-way ANOVA revealed a significant main effect of footwear type on ankle inversion proprioception (F = 7.513, p = 0.014, &#x3b7;p2 = 0.306). No significant main effect was fo",
-   "doi": "10.3389/fbioe.2026.1911629",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42978733/",
-   "title_zh": "鞋履类型和踏步高度对健康年轻女性下楼梯时踝关节内翻本体感觉的影响",
-   "abstract_zh": "研究健康年轻女性在两种鞋履条件下、两种踏步高度下下楼梯时的踝关节内翻本体感觉。18名健康的年轻女性参与了研究。在穿平底鞋（FS）和高跟鞋（HHS）下台阶时，使用落地踝关节内翻辨别仪（AIDAL）评估踝关节内翻本体感觉，台阶踏步高度分别为15 cm和30 cm。 绘制了受试者工作特征（ROC）曲线，并将ROC曲线下面积（AUC）计算为踝关节本体感觉评分。采用双因素方差分析（ANOVA）来检验踏步板高度和鞋类类型对踝关节内翻本体感觉的影响。双因素方差分析显示，鞋类类型对踝关节内翻本体感觉有显著的主效应（F = 7.513，p = 0.014，ηp2 = 0.306）。 未发现显著的主效应",
    "brands": [
     "综合/其他"
    ]
@@ -685,28 +641,6 @@
   },
   {
    "type": "paper",
-   "source": "PubMed",
-   "tag": "后跟 / 稳定性",
-   "title": "Development of a Novel Modular Footwear Setup for Testing the Isolated Biomechanical Effects of Footwear Features",
-   "date": "2026-09-01",
-   "authors": [
-    "Sarlak H",
-    "Shakir K",
-    "Rogati G",
-    "Sartorato G"
-   ],
-   "venue": "Journal of foot and ankle research",
-   "abstract": "In footwear science, the effect of specific design features on biomechanical parameters during common motor tasks is often confounded by simultaneous changes in other shoe conditions. This study proposes and assesses the repeatability of a new tool, namely the Modular Footwear Setup (MFS), to assess the effects of midsole modifications on lower-limb joint kinematics and in-shoe pressure measurements. The MFS uses a micro-hook-and-loop fastening system and a custom alignment device to enable fast and reliable midsole attachment/detachment to/from the upper. Repeatability of joint kinematics and in-shoe pressure parameters was tested in 10 healthy participants (5M, 5F; age&#xa0;=&#xa0;33.2&#xa0;&#xb1;&#xa0;9.2&#xa0;yrs; BMI&#xa0;=&#xa0;21.5&#xa0;&#xb1;&#xa0;2.8&#xa0;kg*m-2) across three walking sessions. The effect of the MFS fixation method was assessed by comparing relevant biomechanical",
-   "doi": "10.1002/jfa2.70203",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42627727/",
-   "title_zh": "开发一种新型模块化鞋类装置，用于测试鞋类特征的独立生物力学效应",
-   "abstract_zh": "在鞋类科学中，在常见运动任务中，特定设计特征对生物力学参数的影响往往会因鞋子其他条件的同时变化而受到干扰。本研究提出了一种新工具，即模块化鞋类装置（MFS），并评估了其重复性，以评估中底改动对下肢关节运动学和鞋内压力测量的影响。 MFS采用微型钩环紧固系统和定制对准装置，使中底能够快速、可靠地与鞋面连接/分离。在三轮步行测试中，对10名健康参与者（5名男性，5名女性；年龄 = 33.2 ± 9.2 岁；BMI = 21.5 ± 2.8 kg*m-2 ）的关节运动学和鞋内压力参数的可重复性进行了测试。 通过比较相关生物力学参数，评估了MFS固定方法的效果。",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "paper",
    "source": "Europe PMC",
    "tag": "AFT / 跑鞋技术",
    "title": "Rocker Geometry in Running Footwear: A Scoping Review of Definitions, Commercial Descriptors and Outcome Measures",
@@ -839,28 +773,6 @@
   },
   {
    "type": "paper",
-   "source": "PubMed",
-   "tag": "后跟 / 稳定性",
-   "title": "Development of a Stability Criterion for Men's Basketball Shoes During Mediolateral Cutting Maneuvers",
-   "date": "2026-07-24",
-   "authors": [
-    "Izhiman Y",
-    "Calvert LB",
-    "Meehan-Numminen LTK",
-    "Ahsan Z"
-   ],
-   "venue": "Annals of biomedical engineering",
-   "abstract": "Ankle and knee injuries are common in court sports such as basketball and tennis, where there is an emphasis on cutting maneuvers and cleats are not a viable footwear solution. Such maneuvers generate substantial lateral ground reaction forces with the potential to overcome native anatomic ankle stability. The goal of this study was to develop a simple criterion that could be applied to assess the design of basketball shoes in an effort to enhance ankle stability and subsequently reduce lower extremity injuries. The criterion relates the foot's vertical force (Fv) and mediolateral force (Fml) to the sole and wall thicknesses of the shoe through a critical ratio F v t F ml h , where a critical ratio of is less than 1 denotes shoe instability. To evaluate our proposed criterion, a closed-form analysis combining force data from cutting movements characterized in previously published studies",
-   "doi": "10.1007/s10439-026-04298-0",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42498917/",
-   "title_zh": "在内外侧变向动作中男士篮球鞋稳定性标准的制定",
-   "abstract_zh": "在篮球和网球等球类运动中，踝关节和膝关节损伤很常见，这些运动强调急停急转动作，而钉鞋并不是可行的鞋类解决方案。此类动作会产生较大的侧向地面反作用力，有可能超过踝关节的天然解剖稳定性。 本研究的目的是制定一个简单的标准，可用于评估篮球鞋的设计，以期增强踝关节稳定性，进而减少下肢损伤。该标准通过临界比F v t F ml h将足部的垂直力（Fv）和内外侧力（Fml）与鞋底和鞋帮厚度联系起来，其中临界比小于1表示鞋子不稳定。 为了评估我们提出的标准，我们对先前发表的研究中描述的切割动作的力学数据进行了闭合形式分析，",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "paper",
    "source": "Europe PMC",
    "tag": "中底材料 / 发泡",
    "title": "Footwear Characteristics and Their Impact on Gait and Balance in Older Adults: A Systematic Review of Recent Evidence",
@@ -898,27 +810,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42393908/",
    "title_zh": "改变先进跑鞋中底的顺应性如何影响额状面运动学与动力学？",
    "abstract_zh": "与传统的远距离跑鞋相比，先进的鞋类技术远距离跑鞋（ AFT ）已被证明可以降低以给定速度跑步的氧气成本。这可能至少部分是由AFT的合规、弹性中底特性驱动的。增加后中底的顺应性可以进一步提高运行经济性，但也可能导致正面平面运动增加，从而导致不稳定性。 本研究使用一种具有三种不同中底特性的先进鞋类技术跑鞋，量化了跑步时的正面平面运动学和动力学。三种鞋子条件的Asker C合规值分别为C-55、C-45和C-25。21名男性和女性跑步者在力学仪器的跑步机上以两种速度在每种鞋子条件下跑步，同时同步记录运动学。 正面平面地面反作用力和后脚， kn",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "paper",
-   "source": "PubMed",
-   "tag": "后跟 / 稳定性",
-   "title": "Study on Ergonomic Footwear Design framework informed by lower limb Biomechanical Characteristics",
-   "date": "2026-06-30",
-   "authors": [
-    "Zhongliang Z",
-    "Lihong L",
-    "Jinyuan T"
-   ],
-   "venue": "Work (Reading, Mass.)",
-   "abstract": "BackgroundFoot ailments like plantar fasciitis are increasingly prevalent, exacerbated by improper footwear and urban environments that alter natural biomechanics, necessitating ergonomic solutions.ObjectiveThis study aims to develop an integrated ergonomic footwear design framework grounded in the biomechanical characteristics of the lower limb. The goal is to translate principles of dynamics and kinematics into practical design strategies that enhance comfort, prevent injury, and improve mobility across diverse populations.MethodsAn interdisciplinary approach was employed, synthesizing findings from biomechanical literature, material science, and ergonomic design. The methodology involved analyzing the interaction between foot anatomy, gait mechanics, and existing footwear shortcomings to derive data-driven design principles for key components including the toe box, rocker sole, arch s",
-   "doi": "10.1177/10519815261462136",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42378044/",
-   "title_zh": "基于下肢生物力学特征的人体工程学鞋履设计框架研究",
-   "abstract_zh": "背景：足底筋膜炎等足部疾病日益普遍，不合适的鞋履和改变自然生物力学的城市环境加剧了这种情况，因此需要采取人体工程学解决方案。目的：本研究旨在基于下肢的生物力学特征，开发一个综合性的人体工程学鞋履设计框架。 其目标是将动力学和运动学原理转化为实用的设计策略，以提高舒适度、预防受伤并改善不同人群的活动能力。方法：采用跨学科方法，综合生物力学文献、材料科学和人体工程学设计的研究成果。 该方法涉及分析足部解剖结构、步态力学和现有鞋履缺陷之间的相互作用，以得出针对关键部件（包括鞋头、弧形鞋底、足弓支撑）的数据驱动型设计原则。",
    "brands": [
     "综合/其他"
    ]
@@ -1296,9 +1187,144 @@
    "brands": [
     "综合/其他"
    ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Comparative analysis of foam-only versus carbon-plated advanced footwear technology spikes in distance runners",
+   "date": "2025-11-19",
+   "authors": [
+    "Wu Y",
+    "Zhang H",
+    "Wang S",
+    "Lu C"
+   ],
+   "venue": "Frontiers in physiology",
+   "abstract": "Advanced footwear technology (AFT) spikes are commonly offered in two configurations: foam only and foam combined with a carbon fiber plate. Whether the plate provides additional metabolic or performance benefits over foam-only designs remains uncertain. Therefore, this study compared physiological, biomechanical, and perceptual responses to two commercially available AFT spikes (Nike ZoomX Dragonfly, foam only; Nike Air Zoom Victory, foam plus carbon plate) in trained and national-level distance runners. Thirteen male middle- and long-distance runners (trained, n = 6; national-level, n = 7) completed three randomized 1600-m submaximal trials on an outdoor track at 16 km&#xb7;h-1 (trained) or 18 km&#xb7;h-1 (national-level). Running economy (RE) was assessed using a portable gas analyzer (MetaMax 3B-R2); spatiotemporal gait variables were recorded with shoe-mounted sensors (RunScribeTM);",
+   "doi": "10.3389/fphys.2025.1703854",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41347023/",
+   "title_zh": "针对长跑运动员的纯泡沫与碳板先进鞋类技术钉鞋的比较分析",
+   "abstract_zh": "先进鞋类技术（AFT）鞋钉通常有两种配置：纯泡沫和泡沫与碳纤维板的组合。与纯泡沫设计相比，碳板是否能带来额外的代谢或性能益处仍不确定。 因此，本研究比较了受训运动员和国家级长跑运动员对两种市售AFT钉鞋（Nike ZoomX Dragonfly，仅泡沫；Nike Air Zoom Victory，泡沫加碳板）的生理、生物力学和感知反应。 13名男性中长跑运动员（训练组，n = 6；国家级，n = 7）在室外跑道上以16 km·h-1（训练组）或18 km·h-1（国家级）的速度完成了三次随机的1600米次最大强度测试。使用便携式气体分析仪（MetaMax 3B-R2）评估跑步经济性（RE）；使用鞋载传感器（RunScribeTM）记录时空步态变量；",
+   "brands": [
+    "Nike"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Influence of Carbon-fiber Shoes on Outdoor Running Biomechanics as Assessed with Wearable Sensors",
+   "date": "2025-10-01",
+   "authors": [
+    "Spencer M",
+    "Goldcamp N",
+    "McCrory JL"
+   ],
+   "venue": "International journal of exercise science",
+   "abstract": "Carbon-fiber shoes feature a stiff yet lightweight curved carbon-fiber plate embedded in the sole and a resilient midsole foam. These shoes create spring-like rebounding effect that has proven to decrease energy consumption and enhance athletic performance. To date, most biomechanics research on carbon-fiber shoes has been laboratory-based. The purpose of our study was to compare running biomechanics in competitive runners wearing carbon-fiber shoes or traditional shoes using wearable sensors on an outdoor composite track. Ten elite runners (9F, 1M) who consistently ran over 30 miles per week and owned a pair of carbon-fiber shoes participated. The experiment consisted of three 40-meter run trials in carbon-fiber shoes and three trials in traditional running shoes. The self-selected speed was held constant between the two conditions. Two Inertial Measurement Units (IMUs) were strapped on",
+   "doi": "10.70252/JMBI4851",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41079263/",
+   "title_zh": "通过可穿戴传感器评估碳纤维跑鞋对户外跑步生物力学的影响",
+   "abstract_zh": "碳纤维跑鞋的鞋底嵌入了一块坚硬但轻盈的弧形碳纤维板，并采用了富有弹性的中底泡沫。这些跑鞋能产生类似弹簧的弹力效果，经证实可降低能量消耗并提升运动表现。迄今为止，大多数关于碳纤维跑鞋的生物力学研究都是在实验室进行的。 本研究的目的是使用可穿戴传感器，在室外复合跑道上比较穿着碳纤维跑鞋或传统跑鞋的竞技跑者的跑步生物力学。参与者包括十名精英跑者（9名女性，1名男性），他们每周持续跑步超过30英里，并拥有一双碳纤维跑鞋。该实验包括三次穿着碳纤维跑鞋的40米跑步测试和三次穿着传统跑鞋的测试。 在两种条件下，自选速度保持不变。绑上了两个惯性测量单元（IMU）",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Persistent Improvements in Running Economy With Advanced Footwear Technology During Prolonged Running in Trained Male Runners",
+   "date": "2025-10-01",
+   "authors": [
+    "Madsen LL",
+    "Abel K",
+    "Hansen AA",
+    "Christensen PM"
+   ],
+   "venue": "Scandinavian journal of medicine & science in sports",
+   "abstract": "This study evaluated the effects of a top-tier carbon plated shoe with highly responsive foam (CP-shoe) on changes in running economy (RE) and running speed at lactate threshold (LT) before, during, and after prolonged running. Ten male distance runners (half-marathon time: 75&#x2009;&#xb1;&#x2009;3&#x2009;min) completed a series of tests. Initially, two graded treadmill tests were undertaken in a well-rested state while wearing either a CP-shoe or non-carbon plated shoe (NCP-shoe) to determine RE and LT-speed (LTCP and LTNCP). On separate days, participants then performed three 80-min runs in randomized order: twice at 95% LTNCP (14.7&#x2009;&#xb1;&#x2009;0.5&#x2009;km&#xb7;h-1, once with each shoe) and once at 95% LTCP (15.2&#x2009;&#xb1;&#x2009;0.4&#x2009;km&#xb7;h-1, CP-shoe only). RE, blood lactate concentration ([La-]b), heart rate (HR), and perceived exertion (Borg scale) were rec",
+   "doi": "10.1111/sms.70139",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41001734/",
+   "title_zh": "在训练有素的男性跑者长时间跑步期间，采用先进的鞋类技术，跑步经济性持续改善",
+   "abstract_zh": "本研究评估了具有高回弹泡沫的顶级碳板跑鞋（CP-鞋）对长时间跑步前、中、后跑步经济性（RE）和乳酸阈值（LT）下跑步速度变化的影响。十名男性长跑运动员（半程马拉松成绩：75 ± 3 分钟）完成了一系列测试。 最初，在充分休息的状态下，穿着CP跑鞋或非碳板跑鞋（NCP跑鞋）进行了两次分级跑步机测试，以确定RE和LT速度（LTCP和LTNCP）。 随后，参与者在不同的日子里以随机顺序进行了三次80分钟的跑步：两次以95% LTNCP（14.7 ± 0.5 km·h-1，每种跑鞋各一次），一次以95% LTCP（15.2 ± 0.4 km·h-1，仅限CP跑鞋）。记录了RE、血乳酸浓度（[La-]b）、心率（HR）和主观运动强度（Borg量表）。",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "Effects of selected features of advanced footwear technology on lower limb joint work",
+   "date": "2025-09-01",
+   "authors": [
+    "Ghanbari A",
+    "Vienneau J",
+    "Nigg SR",
+    "Nigg BM"
+   ],
+   "venue": "Sports biomechanics",
+   "abstract": "The objective of this study was to isolate the effects of two key components of Advanced Footwear Technology, the curved carbon fibre plate and the midsole material, on lower-limb joint work. Sixteen male recreational runners ran overground at a speed of 3.9 (&#xb1;5%) metres per second in three shoe conditions: a standard Nike Vaporfly 4% (Original VP4), a modified version without the curved carbon fibre plate (No Plate) and a version with the PEBA midsole material replaced with EVA foam (EVA). Motion capture and force platform data were recorded to determine positive and negative metatarsophalangeal, ankle, knee, and hip joint work, and positive and negative foot&#x2009;+&#x2009;footwear work across the different conditions. Removing the carbon fibre plate significantly increased negative work at the metatarsophalangeal joint and positive work at the ankle. Replacing PEBA with EVA sign",
+   "doi": "10.1080/14763141.2025.2508244",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40420560/",
+   "title_zh": "先进鞋类技术选定特征对下肢关节作用的影响",
+   "abstract_zh": "本研究的目的是分离先进鞋类技术（AFT）的两个关键部件（弧形碳纤维板和中底材料）对下肢关节运动的影响。 16名男性业余跑者以3.9（±5%）米/秒的速度在地面上跑步，并分别穿着三种款式的跑鞋：标准款Nike Vaporfly 4%（原版VP4）、不带弧形碳纤维板的改良款（无碳板）以及中底材料由PEBA更换为EVA泡沫的款式（EVA）。 记录了动作捕捉和测力台数据，以确定跖趾关节、踝关节、膝关节和髋关节的正功和负功，以及在不同条件下的足部+鞋类的正功和负功。去除碳纤维板后，跖趾关节的负功显著增加，而踝关节的正功显著增加。将PEBA替换为EVA",
+   "brands": [
+    "Nike"
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "PubMed",
+   "tag": "中底材料 / 发泡",
+   "title": "[The Influence of Different Running Shoe Technologies on the Musculoskeletal Load in Running and Injury Outcomes in Recreational Runners]",
+   "date": "2025-06-01",
+   "authors": [
+    "Brüggemann GP",
+    "Esser T",
+    "Rehorst S",
+    "Hirschhäuser E"
+   ],
+   "venue": "Sportverletzung Sportschaden : Organ der Gesellschaft fur Orthopadisch-Traumatologische Sportmedizin",
+   "abstract": "This biomechanical study of 38 male and female recreational runners demonstrates the relationship between the four most frequently used footwear technologies and the biomechanical load on the lower extremities during running. Running with the four midsole technologies ((1) neutral, cushioning running shoes (N_LS), (2) supportive, motion control running shoes (S_LS), (3) maximalist, carbon-fibre plate running shoes (M_LS), and (4) running shoes with a U-shaped midsole construction and highly cushioning foam (U_LS)) indicates a strong impact of the midsole technology on the kinetics of the lower extremities. Midsole construction and material of the four running shoe categories systematically influence joint moments at the foot, ankle joint, and knee joint, thereby modulating the mechanical load on the biological structures of the lower extremities with each running step. The data demonstra",
+   "doi": "10.1055/a-2563-4935",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40398446/",
+   "title_zh": "[不同跑鞋技术对跑步中骨骼肌负荷以及业余跑者受伤结果的影响]",
+   "abstract_zh": "这项针对38名男女业余跑步者的生物力学研究表明，四种最常使用的鞋类技术与跑步过程中下肢所承受的生物力学负荷之间存在关联。 使用四种中底技术的跑鞋（（1）中性缓震跑鞋（N_LS）、（2）支撑性动态控制跑鞋（S_LS）、（3）厚底碳纤维板跑鞋（M_LS）和（4）采用U形中底结构和高缓震泡沫的跑鞋（U_LS））进行跑步表明，中底技术对下肢运动力学具有显著影响。 四类跑鞋的中底结构和材料系统性地影响足部、踝关节和膝关节的关节力矩，从而在每一步跑步中调节下肢生物结构的机械负荷。数据表明，",
+   "brands": [
+    "综合/其他"
+   ]
   }
  ],
  "news": [
+  {
+   "type": "news",
+   "source": "Google News · 碳板 跑鞋",
+   "title": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览 - 香港01",
+   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQZUo2d0xWWVRIYVBuNEwtUlZQbmFaLU9jUkt4RTFldl9hLVExc1JtNG92Vl9IbHZoQjBUVC1FLThMS1pQWjA2YmREQWtkd2FSU0NFN3lQNXpUbjZob0NWS2hLUWdFak84a0ZnLUFid0JsNE1BSzlEVWJaNC1PLWNmU3BSM2I1Ujh4dWF2UEFMTzg3NktTMVhJc2p2UkRFZ193VVM2TmlVbTh6enh1U2RlOWxqUTJQN3JWcHZURFRoY09mUlhnbXJHZkVya2xBaE9NYThJbDRudmlYdTMxWEVSaG1YQnZwOVV4Q1NlR3dRQlYxSEJ0WnoxdURMRlZYLS10SElHX245ZER1U0E1M2lKSTEtZmFXQWcxcE1hdUNDVW40VUlrQ203M3hLSlFHZDZmR3BqaW0wY1hSV0pMR0huQ2lhMUYtTVAyV0tOc0Y4Z0M0TVUtblBDQ2x1UThtVFVZSlBIM0RiU3JhNFc0VFNGT05HT1dLWE5LS0JSQkdhYWVJM0hIQWhuM2lzWEd4cklGRUcwZGlhRW9YNllQOXhXVWln?oc=5",
+   "date": "2026-12-25",
+   "abstract": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览&nbsp;&nbsp;香港01",
+   "title_zh": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览 - 香港01",
+   "abstract_zh": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览&nbsp;&nbsp;香港01",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 运动品牌 美通社 发布",
+   "title": "HIGHFLEX PRO 绿氨糖上市 - 美通社",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrcUx6RzJQRktfbkZGLWg0Q2tzQ1JncDA1Q3hyYXktRzFMTGY4a1dXd182cGZ6MEZ5OFQtenNSRkYtSTMwS0JWQXVpZGJ5RHNwc0RzX2tHRQ?oc=5",
+   "date": "2026-12-25",
+   "abstract": "HIGHFLEX PRO 绿氨糖上市&nbsp;&nbsp;美通社",
+   "title_zh": "HIGHFLEX PRO 绿氨糖上市 - 美通社",
+   "abstract_zh": "HIGHFLEX PRO 绿氨糖上市&nbsp;&nbsp;美通社",
+   "brands": [
+    "综合/其他"
+   ]
+  },
   {
    "type": "news",
    "source": "Believe in the Run",
@@ -1511,7 +1537,7 @@
    "type": "news",
    "source": "Google News · supercritical foam midsole",
    "title": "The Diadora Nucleo 3 Doesn’t Need Supercritical Foam and Neither Do You - Slowtwitch News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFllbFFBNC1Od3RUWjV5aWZUbVNSTmJMTEpOTkdOSndHVnVKSS12VzFJb3dWYWtXS2liQW9td2lEMnh6Y0xQcjZSdFFJQWpxQU04d3NnaW10Q2pEcFFvN3NCbU5pNHZDVnRIVXBKVGRQVW5ZOGxIQU5HOEt3azNQQ1JxdUU0aXBacWliSlg2N1l6aVgxZ3BDZlFKa2NGVWNmNDhBMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFlPQnpiUTRQWHhHbnpJdHhSazBfMU5FeGlXb1AzRG1oejExSW1FOFFUNUlHVE8zTFB4aHhtRTNIRjhlVXFXN1RGMjA2OWY0ZGJaN1lJNzdZaHNwSmk4TWxDLWN6ZkJoa1J0U1F3VkduaERucksxMnVpblo3YlNzYTgyT1NRZjBuTGJqdjZMOHhwTnJYcnNTVEhmWGhtUS1jTDlLaVYwQ191Zw?oc=5",
    "date": "2026-12-18",
    "abstract": "The Diadora Nucleo 3 Doesn’t Need Supercritical Foam and Neither Do You&nbsp;&nbsp;Slowtwitch News",
    "title_zh": "Diadora Nucleo 3不需要超临界泡沫，您也不需要——Slowtwitch新闻",
@@ -1717,19 +1743,6 @@
   },
   {
    "type": "news",
-   "source": "Google News · 运动鞋 材料创新",
-   "title": "将石头做成冬装面料，安踏用8000+专利改写国货运动科技硬核答卷 - huacheng.gz-cmc.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnBoNlpReTA1cGU1ZFhwNzVJclpSYVR1ODY5a01SLTdkMURscHBkcGVQRGlOVVBYYlNlbU5tZi1EMzR1ZEg0U0RrT3JxMG5RaXR5c0M2SGJ6V19zdFBvWFVpbDJNZDd6eUNkbkd0azdkOUZvNXlpODRVQjdYRUFYeDdhT0JEOVd2T0E?oc=5",
-   "date": "2026-12-12",
-   "abstract": "将石头做成冬装面料，安踏用8000+专利改写国货运动科技硬核答卷&nbsp;&nbsp;huacheng.gz-cmc.com",
-   "title_zh": "将石头做成冬装面料，安踏用8000+专利改写国货运动科技硬核答卷 - huacheng.gz-cmc.com",
-   "abstract_zh": "将石头做成冬装面料，安踏用8000+专利改写国货运动科技硬核答卷&nbsp;&nbsp;huacheng.gz-cmc.com",
-   "brands": [
-    "安踏"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Google News · supercritical foam midsole",
    "title": "Running shoe foams explained: PEBA, A-TPU, TPEE, TPU and EVA in plain English - Alastair Running",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xQVlTYkFlb1RibE1DTkdUMzdQSkFmWFlPMERRRDU1VHMxMHdvU3lFZ2VjYm9aOWNPRWZlLVdMdHJiQW1oUEw2djlvVHlST293ai1DOVRvc3E5ZXA3Nm11MFJ0cTgzeG1qTDFWQTB3?oc=5",
@@ -1796,12 +1809,12 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​ - 手机新浪网",
+   "title": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​ - 新浪网",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jLWJ3NHRqcmVOR1pnZUlRZWpaU0hVc3JPY19HYzVaS3FrUW94QVhsRWtybEVsaDd5ODBibzJuNEVsQ3hUXzdwSE4wLTNNWUNUYjB0WEkwLXV5RlVEeTFGYnNVUQ?oc=5",
    "date": "2026-12-10",
-   "abstract": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​&nbsp;&nbsp;手机新浪网",
-   "title_zh": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​ - 手机新浪网",
-   "abstract_zh": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​&nbsp;&nbsp;手机新浪网",
+   "abstract": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​&nbsp;&nbsp;新浪网",
+   "title_zh": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​ - 新浪网",
+   "abstract_zh": "63 岁的李连杰在上海亮相，出席鸿星尔克零重力跑鞋发布会。他坐姿端正，上台手持话筒，整体状态看着很从容！ ​&nbsp;&nbsp;新浪网",
    "brands": [
     "鸿星尔克"
    ]
@@ -1809,12 +1822,12 @@
   {
    "type": "news",
    "source": "Google News · 中乔体育 跑鞋",
-   "title": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族 - 新浪网",
+   "title": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族_新浪新闻 - 手机新浪网",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MnZySmtjNVNpdkc0QlNkbGNLeG5xanVSWll2a3NrZUJNNTNFY29mRWJ6LWFDOXNvdUgzSFd6MVI5RERIcHV4allnSjBYMExCWmxqallOdG5CUWJQYTJfMlpyVQ?oc=5",
    "date": "2026-12-10",
-   "abstract": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族&nbsp;&nbsp;新浪网",
-   "title_zh": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族 - 新浪网",
-   "abstract_zh": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族&nbsp;&nbsp;新浪网",
+   "abstract": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "title_zh": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族_新浪新闻 - 手机新浪网",
+   "abstract_zh": "把光之轨迹穿在脚上，这双飞影PB7.0 想让你跑得更快|飞影PB7.0|中乔体育|QIAODAN|飞影竞赛家族_新浪新闻&nbsp;&nbsp;手机新浪网",
    "brands": [
     "综合/其他"
    ]
@@ -1873,32 +1886,6 @@
   },
   {
    "type": "news",
-   "source": "Google News · 超临界发泡 中底",
-   "title": "吴荣照回应零重力跑鞋售价：科技平权定价重构行业 - 微博",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Wel9ISFJlUnI4ZnZveEpROURUYnNRTWw3SXZ2M1QwYWc4THdwaUUzN19NZGxxLVRsTWE3b3gybnRsY2JBeDBybWttT2JyaUJyeGFjTFl3?oc=5",
-   "date": "2026-12-08",
-   "abstract": "吴荣照回应零重力跑鞋售价：科技平权定价重构行业&nbsp;&nbsp;微博",
-   "title_zh": "吴荣照回应零重力跑鞋售价：科技平权定价重构行业 - 微博",
-   "abstract_zh": "吴荣照回应零重力跑鞋售价：科技平权定价重构行业&nbsp;&nbsp;微博",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · 碳板 跑鞋",
-   "title": "军工同源碳纤维在跑鞋碳板上的应用解读 - 中国报业",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BNGx4em1EeEJ1RE1rUFgxOUdjc2FpMEZZUVFRV0NFcWh3RHlXSjRwTGwtaC0xSnBWSnpQb2JuR1BteXBZTTAxOElQNndYeVNfV184?oc=5",
-   "date": "2026-12-08",
-   "abstract": "军工同源碳纤维在跑鞋碳板上的应用解读&nbsp;&nbsp;中国报业",
-   "title_zh": "军工同源碳纤维在跑鞋碳板上的应用解读 - 中国报业",
-   "abstract_zh": "军工同源碳纤维在跑鞋碳板上的应用解读&nbsp;&nbsp;中国报业",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Google News · 跑鞋 生物力学",
    "title": "巴菲特的投资哲学，在跑鞋行业也奏效了 - ECO氪体",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCOXNsdzJoanhrTzIwR0J1Vlp3ZDE4cEpGV2dGR19mcWhBZVhwRDhVYXpBR3c5TTNCNURfY3N6RUZjTnBMWG9LQnM1TDFra0NyMDExV3kwQ01OT0ExaEdhWmJTU2NKY1FqUEZB?oc=5",
@@ -1926,27 +1913,27 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "鸿星尔克官方微博： - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KVTVmdHdTdFVNcU1vdUxKeHdWYm41eC01MHFNcjN6ZlZhWGtRYzdaRE9FblZjQ0xZM0htUUZPYnlfbjhsZFJfbDl4N1Q5MTVSU3Q5ZFRkUXJsWE1lSElJRVVjRQ?oc=5",
+   "title": "新浪网· - 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UOEtoRHNVRmtaekluUWREcEN6RHNTUi1iWjJzZDc0czRiYUk1S3o3YlBMTVJaOFRsM21BZUs1MzVKNGNkSFpXR1NyYklqeW5aODZFV3A0WHJvSzhWT2NUaGw3SQ?oc=5",
    "date": "2026-12-08",
-   "abstract": "鸿星尔克官方微博：&nbsp;&nbsp;手机新浪网",
-   "title_zh": "鸿星尔克官方微博： - 手机新浪网",
-   "abstract_zh": "鸿星尔克官方微博：&nbsp;&nbsp;手机新浪网",
+   "abstract": "新浪网·&nbsp;&nbsp;手机新浪网",
+   "title_zh": "新浪网· - 手机新浪网",
+   "abstract_zh": "新浪网·&nbsp;&nbsp;手机新浪网",
    "brands": [
-    "鸿星尔克"
+    "综合/其他"
    ]
   },
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻 - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ODZWbVJxQkRRQ052Zno5NkhnekFHdVN2ZEsxenRMSHhabDlpdlBaeHNQaEo1MFBScDdxTEI2dkxZQ0NmTXRxYkthNDdNV1RUbWtXeEJMVU0tQ21udzlZQzV1cw?oc=5",
+   "title": "新浪网· - 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KVTVmdHdTdFVNcU1vdUxKeHdWYm41eC01MHFNcjN6ZlZhWGtRYzdaRE9FblZjQ0xZM0htUUZPYnlfbjhsZFJfbDl4N1Q5MTVSU3Q5ZFRkUXJsWE1lSElJRVVjRQ?oc=5",
    "date": "2026-12-08",
-   "abstract": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻&nbsp;&nbsp;手机新浪网",
-   "title_zh": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻 - 手机新浪网",
-   "abstract_zh": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻&nbsp;&nbsp;手机新浪网",
+   "abstract": "新浪网·&nbsp;&nbsp;新浪网",
+   "title_zh": "新浪网· - 新浪网",
+   "abstract_zh": "新浪网·&nbsp;&nbsp;新浪网",
    "brands": [
-    "鸿星尔克"
+    "综合/其他"
    ]
   },
   {
@@ -1965,12 +1952,25 @@
   {
    "type": "news",
    "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "新浪网· - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UOEtoRHNVRmtaekluUWREcEN6RHNTUi1iWjJzZDc0czRiYUk1S3o3YlBMTVJaOFRsM21BZUs1MzVKNGNkSFpXR1NyYklqeW5aODZFV3A0WHJvSzhWT2NUaGw3SQ?oc=5",
+   "title": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻 - 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ODZWbVJxQkRRQ052Zno5NkhnekFHdVN2ZEsxenRMSHhabDlpdlBaeHNQaEo1MFBScDdxTEI2dkxZQ0NmTXRxYkthNDdNV1RUbWtXeEJMVU0tQ21udzlZQzV1cw?oc=5",
    "date": "2026-12-08",
-   "abstract": "新浪网·&nbsp;&nbsp;手机新浪网",
-   "title_zh": "新浪网· - 手机新浪网",
-   "abstract_zh": "新浪网·&nbsp;&nbsp;手机新浪网",
+   "abstract": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻&nbsp;&nbsp;新浪网",
+   "title_zh": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻 - 新浪网",
+   "abstract_zh": "李连杰现场体验：尔克跑鞋要进入硅胶时代了？|鸿星尔克|ERKE|李连杰|跑鞋|零重力_新浪新闻&nbsp;&nbsp;新浪网",
+   "brands": [
+    "鸿星尔克"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · 鸿星尔克 跑鞋",
+   "title": "新浪网· - 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xeS1TQlBRdW1ENkdxTnk3b3d0emJ1Vy16aW42bUEwRm9zTGZ0cFJzbHBzUmFnY0xMZVNCRElqdS03TmpmckxubW9JS2gzLXMwYjcyek1HSll5a2luVWxfa01IWQ?oc=5",
+   "date": "2026-12-08",
+   "abstract": "新浪网·&nbsp;&nbsp;新浪网",
+   "title_zh": "新浪网· - 新浪网",
+   "abstract_zh": "新浪网·&nbsp;&nbsp;新浪网",
    "brands": [
     "综合/其他"
    ]
@@ -2081,19 +2081,6 @@
   },
   {
    "type": "news",
-   "source": "Google News · 鸿星尔克 跑鞋",
-   "title": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻 - 手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6NDZLWm1tS2pOXzdIeHNYY3J2aHFJRlFzMFRhU2d5VllabDlCZVNkbnRReHFVQ25LeEJIcDJ3OHdVekhGanJpb2F0cTZFY2RqUXlNT2hLZTduOFlxUTd2ZTJZYw?oc=5",
-   "date": "2026-12-08",
-   "abstract": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻&nbsp;&nbsp;手机新浪网",
-   "title_zh": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻 - 手机新浪网",
-   "abstract_zh": "走在大街上才发现，年轻人图轻便，长辈们却偏爱皮鞋|鸿星尔克|零重力跑鞋|运动鞋|皮鞋_新浪新闻&nbsp;&nbsp;手机新浪网",
-   "brands": [
-    "鸿星尔克"
-   ]
-  },
-  {
-   "type": "news",
    "source": "Google News · Nike Adidas new midsole foam",
    "title": "10 Best Dad Shoes to Make You King of the Cookout - Man of Many",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZT3hKRUh3d19JbkYtaS02UTdoa2dNNUNmLWItSXh1TXRyTm15NFVvaURYSkRiQjd3Q3NQRDhvX2dPeVgxOVFhNVhlakF1Vk1XMGpSTlJOSWx5VDB3aEJ5MQ?oc=5",
@@ -2101,6 +2088,19 @@
    "abstract": "10 Best Dad Shoes to Make You King of the Cookout&nbsp;&nbsp;Man of Many",
    "title_zh": "10款最棒的爸爸鞋，让你成为烧烤派对的焦点——Man of Many",
    "abstract_zh": "10款最佳老爹鞋，助您成为烧烤派对的焦点  Man of Many",
+   "brands": [
+    "综合/其他"
+   ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · Covestro footwear foam",
+   "title": "Polyol for Polyurethane Market Size, Share & Forecast [2034] - Fortune Business Insights",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGozbk1ENzQ2VXZJVUxtQmlpSHNvblNVWGZoeEI2bEhERFZscmktWjh2X192TTY0UDVwb1NIeVZEOVQ5UWVSc0pBZWp1Y3YwcU9OSTdhM3k0S254SGZvcWhnYTJFNE5HMzd3NHZjOGhNUkdfRUc1MnJTM3I1N185RDY0NA?oc=5",
+   "date": "2026-12-07",
+   "abstract": "Polyol for Polyurethane Market Size, Share & Forecast [2034]&nbsp;&nbsp;Fortune Business Insights",
+   "title_zh": "聚氨酯用多元醇市场规模、份额和预测 [2034] - Fortune Business Insights",
+   "abstract_zh": "聚氨酯用多元醇市场规模、份额和预测 [2034]  Fortune Business Insights",
    "brands": [
     "综合/其他"
    ]
@@ -2206,19 +2206,6 @@
    "abstract": "Reintroducing BASF Infinergy: From a Single E-TPU Innovation to a Broader TPU Platform&nbsp;&nbsp;World Footwear",
    "title_zh": "重新推出巴斯夫Infinergy：从单一的E-TPU创新到更广泛的TPU平台 - 世界制鞋",
    "abstract_zh": "重新推出巴斯夫Infinergy：从单一的E-TPU创新到更广泛的TPU平台  World Footwear",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "news",
-   "source": "Google News · Covestro footwear foam",
-   "title": "Polyol for Polyurethane Market Size, Share & Forecast [2034] - Fortune Business Insights",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGozbk1ENzQ2VXZJVUxtQmlpSHNvblNVWGZoeEI2bEhERFZscmktWjh2X192TTY0UDVwb1NIeVZEOVQ5UWVSc0pBZWp1Y3YwcU9OSTdhM3k0S254SGZvcWhnYTJFNE5HMzd3NHZjOGhNUkdfRUc1MnJTM3I1N185RDY0NA?oc=5",
-   "date": "2026-11-30",
-   "abstract": "Polyol for Polyurethane Market Size, Share & Forecast [2034]&nbsp;&nbsp;Fortune Business Insights",
-   "title_zh": "聚氨酯用多元醇市场规模、份额和预测 [2034] - Fortune Business Insights",
-   "abstract_zh": "聚氨酯用多元醇市场规模、份额和预测 [2034]  Fortune Business Insights",
    "brands": [
     "综合/其他"
    ]
@@ -2339,9 +2326,38 @@
    "brands": [
     "综合/其他"
    ]
+  },
+  {
+   "type": "news",
+   "source": "Google News · carbon plate running shoe technology",
+   "title": "10 Best Carbon Plate Running Shoes 2026 (By Brand) - RunToTheFinish",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5REJLd0RYUGdVb0J3Y25vYVRQU0lCeDNJbThWeXpmVUVqdVpxeU1IaEJIRGdoYVdEU0ZhbDhEaU9YYzMzT21Da3Nrbm1kUVdDaXJEdlRsZVphdHNXVUllX1YybnRyaVBMUXpr?oc=5",
+   "date": "2026-11-19",
+   "abstract": "10 Best Carbon Plate Running Shoes 2026 (By Brand)&nbsp;&nbsp;RunToTheFinish",
+   "title_zh": "2026年十大最佳碳板跑鞋（按品牌）- RunToTheFinish",
+   "abstract_zh": "2026年10款最佳碳板跑鞋（按品牌）  RunToTheFinish",
+   "brands": [
+    "综合/其他"
+   ]
   }
  ],
  "patents": [
+  {
+   "type": "patent",
+   "source": "Google Patents",
+   "brand": "",
+   "title": "Article of footwear with UV curable material",
+   "title_zh": "采用紫外线固化材料的鞋类制品",
+   "number": "US12835082B2",
+   "date": "2026-12-22",
+   "applicant": "Adidas Ag",
+   "abstract": "An article of footwear may include a padding on an interior of a foot opening or another cushioning element in a first area. The cushioning element may include a UV curable material. A second area (e.g., of an upper) may be affixed with the first area and may include a second UV curable material.",
+   "abstract_zh": "一双鞋品可以包括位于脚部开口内侧的衬垫或位于第一区域的另一缓冲元件。缓冲元件可包括紫外线固化材料。第二区域（例如，鞋面的第二区域）可与第一区域粘合，并且可包括第二种紫外线固化材料。",
+   "url": "https://patents.google.com/patent/US12835082B2/en",
+   "brands": [
+    "adidas"
+   ]
+  },
   {
    "type": "patent",
    "source": "Google Patents",
@@ -2400,7 +2416,7 @@
    "date": "2026-12-15",
    "applicant": "金华造物新材料有限公司",
    "abstract": "The invention belongs to the field of polymer additive manufacturing, and provides a TPU foaming 3D printing wire rod and a preparation method thereof. The wire rod is prepared from a matrix thermoplastic polyurethane elastomer, thermoplastic polyurethane elastomer carrier master batch containing unexpanded thermally-expandable polymer microspheres, hindered phenol antioxidant and phosphite antioxidant, wherein the initial expansion temperature of the microspheres is 185-215 ℃, the maximum expansion temperature of the microspheres is 210-245 ℃, and the retention rate of the wire rod microspher",
-   "abstract_zh": "",
+   "abstract_zh": "本发明属于聚合物增材制造领域，提供了一种TPU发泡3D打印线材及其制备方法。 该线材由基体热塑性聚氨酯弹性体、含有未膨胀热膨胀性聚合物微球的热塑性聚氨酯弹性体载体母料、受阻酚抗氧化剂和亚磷酸酯抗氧化剂制备而成，其中微球的初始膨胀温度为185-215 ℃，微球的最大膨胀温度为210-245 ℃，线材微球的保留率为",
    "url": "https://patents.google.com/patent/CN123289746A/en",
    "brands": [
     "综合/其他"
@@ -2411,12 +2427,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "A supercritical foaming midsole intelligent closed-loop production system",
-   "title_zh": "",
+   "title_zh": "超临界发泡中底智能闭环生产系统",
    "number": "CN123287689A",
    "date": "2026-12-15",
    "applicant": "福建海润速峰新材料有限公司",
    "abstract": "The invention relates to the technical field of shoe material manufacturing and high polymer material forming equipment, and provides an intelligent closed-loop production system for a supercritical foaming midsole. The central dispatching and closed-loop control engine receives the data to carry out compensation calculation, generates an updated control instruction, and sends the updated control instruction to the supercritical permeation reaction unit and the unbalanced mould pressing foaming unit to execute process parameter iteration. The invention realizes the parameter feedback control o",
-   "abstract_zh": "",
+   "abstract_zh": "本发明涉及鞋材制造和高聚物材料成型设备的技术领域，提供了一种超临界发泡中底的智能闭环生产系统。 中央调度和闭环控制引擎接收数据以进行补偿计算，生成更新的控制指令，并将更新的控制指令发送至超临界渗透反应单元和不平衡模压发泡单元，以执行过程参数迭代。本发明实现了参数反馈控制。",
    "url": "https://patents.google.com/patent/CN123287689A/en",
    "brands": [
     "综合/其他"
@@ -2427,12 +2443,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Article of footwear with upper having stitched polymer thread pattern and …",
-   "title_zh": "",
+   "title_zh": "鞋面带有缝制聚合物线图案的鞋类制品，以及……",
    "number": "US12829977B2",
    "date": "2026-12-15",
    "applicant": "Adidas Ag",
    "abstract": "An upper for an article of footwear, the upper including a base layer defining a least a portion of the upper and polymer threads stitched to the base layer. The polymer threads may include a core composed of a first material and a coating composed of a second material, where the melting point of the first material is higher than the melting point of the second material. The polymer threads may be bonded to the base layer by the coating of the polymer threads. The polymer threads may include one or more polymer thread sets stitched in pattern(s) on area(s) of an outer surface of the base layer",
-   "abstract_zh": "",
+   "abstract_zh": "一种用于鞋类产品的鞋面，所述鞋面包括限定鞋面至少一部分的基底层和缝合到基底层上的聚合物纱线。聚合物纱线可包括由第一材料组成的芯部和由第二材料组成的涂层，其中第一材料的熔点高于第二材料的熔点。 聚合物线材可通过聚合物线材的涂层粘合到基底层上。聚合物线材可包括一个或多个聚合物线材组，其以图案缝制在基层的外表面区域上。",
    "url": "https://patents.google.com/patent/US12829977B2/en",
    "brands": [
     "adidas"
@@ -2443,12 +2459,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Integrated molding method for spray-coated abrasion-resistant outer shell and …",
-   "title_zh": "",
+   "title_zh": "喷涂耐磨外壳的一体成型方法和……",
    "number": "CN123254234A",
    "date": "2026-12-11",
    "applicant": "李宁体育科技(北京)有限公司",
    "abstract": "The invention relates to the field of shoemaking, and discloses an integrated forming preparation method of a spray-type wear-resistant shell and a high-elastic PU midsole, which comprises the steps of preparing a CPU and PU midsole polyol composite material and an isocyanate component; introducing CPU material into a bi-component mixing head, controlling the equivalent ratio of isocyanate groups to active hydrogen, spraying the mixture onto the bottom and side wall forming surfaces of a sole forming die after mixing, standing the mixture to enter a pre-gel state, quantitatively filling the PU",
-   "abstract_zh": "",
+   "abstract_zh": "本发明涉及制鞋领域，公开了一种喷涂式耐磨外壳和高弹性PU中底的一体成型制备方法，其包括以下步骤：制备CPU和PU中底多元醇复合材料以及异氰酸酯组分；将CPU材料引入双组分混合头，控制异氰酸酯基团与活性氢的当量比，将混合物喷涂在 混合后，将混合物静置至预凝胶状态，定量填充PU，将PU填充至鞋底成型模具的底部和侧壁成型表面，",
    "url": "https://patents.google.com/patent/CN123254234A/en",
    "brands": [
     "李宁"
@@ -2459,12 +2475,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "A passive front-end based impact peak limiting system and an independent …",
-   "title_zh": "",
+   "title_zh": "一种基于被动式前端的冲击峰值限制系统和独立的……",
    "number": "CN123249425A",
    "date": "2026-12-11",
    "applicant": "晋江市思特思贸易有限公司",
    "abstract": "A passive front-end-based impact peak limiting system and an independent cartridge-shaped buffer module using the same are disclosed. The buffer module includes a low-pressure sealed cavity and an elastic component, which are housed in a non-fixed state, not combined with the upper or lower components, within the internal space of the low-pressure sealed cavity. Within the internal space of the low-pressure sealed cavity, the inner walls of the low-pressure sealed cavity are configured to be spaced apart from at least one of the upper or lower components on the load transmission path, forming ",
-   "abstract_zh": "",
+   "abstract_zh": "本发明公开了一种基于前端的被动式冲击峰值限制系统以及使用该系统的独立筒式缓冲模块。缓冲模块包括低压密封腔和弹性部件，它们以非固定状态容纳在低压密封腔的内部空间内，不与上部或下部部件组合。 在低压密封腔体的内部空间内，低压密封腔体的内壁被配置为与负载传递路径上的上部或下部部件中的至少一个间隔开，形成",
    "url": "https://patents.google.com/patent/CN123249425A/en",
    "brands": [
     "综合/其他"
@@ -2475,12 +2491,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Sole and shoes",
-   "title_zh": "",
+   "title_zh": "鞋底和鞋子",
    "number": "CN122604154B",
    "date": "2026-12-11",
    "applicant": "安踏（中国）有限公司",
    "abstract": "This invention provides a shoe sole and a shoe. The shoe sole includes a midsole and two rigid members. The two rigid members are respectively embedded in the two sidewall surfaces in the width direction of the midsole and extend along the length direction of the shoe sole. Each rigid member crosses the bending point of the midsole in the forefoot area. The sidewall of the midsole is divided into an upper sidewall and a lower sidewall by the rigid members in the thickness direction of the midsole. At least in the portion corresponding to the bending point, the lower sidewall protrudes outward ",
-   "abstract_zh": "",
+   "abstract_zh": "本发明提供了一种鞋底和一种鞋。鞋底包括中底和两个刚性构件。两个刚性构件分别嵌入中底宽度方向上的两个侧壁表面，并沿鞋底长度方向延伸。每个刚性构件均穿过前掌区域中底的弯曲点。 中底的侧壁由中底厚度方向上的刚性构件分隔成上侧壁和下侧壁。至少在对应于弯曲点的位置，下侧壁向外凸出。",
    "url": "https://patents.google.com/patent/CN122604154B/en",
    "brands": [
     "安踏"
@@ -2491,12 +2507,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Sock or the like comprising sock structure with biomechanical effects …",
-   "title_zh": "",
+   "title_zh": "具有生物力学效应的袜子结构……的袜子或类似制品",
    "number": "US20260392456A1",
    "date": "2026-12-10",
    "applicant": "Coffinardi & Delpanno Industries Srl",
    "abstract": "A sock includes a foot part and a leg part extending up to below the knee and has, in one or more areas of its surface extension, one or more structural modification elements of a layer of mesh forming the wall of the sock. Those structural modification elements may be printed, for example, screen-printed, intertwined, and/or incorporated in the structure of the mesh, and are configured to respect the functionality of the leg and foot according to biomechanical, circulatory and neurological aspects to harmonize those effects with each other and obtain therapeutic, preventive and performance-en",
-   "abstract_zh": "",
+   "abstract_zh": "袜子包括脚部和延伸至膝盖以下的腿部，并且在其表面延伸的一个或多个区域具有构成袜子壁的网眼层的一个或多个结构改性元件。 这些结构性改良元件可以被印制（例如，丝网印制）、交织和/或并入网状结构中，并且被配置为根据生物力学、循环和神经学方面来尊重腿部和足部的功能，以便使这些作用相互协调并获得治疗、预防和增强性能的效果。",
    "url": "https://patents.google.com/patent/US20260392456A1/en",
    "brands": [
     "综合/其他"
@@ -2507,12 +2523,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Articles of footwear with uppers comprising a wound component and methods of …",
-   "title_zh": "",
+   "title_zh": "鞋面包含缠绕构件的鞋类制品以及……的方法",
    "number": "US20260392487A1",
    "date": "2026-12-10",
    "applicant": "Adidas Ag",
    "abstract": "Articles of footwear and methods of making articles of footwear including one or more continuous threads wound around anchor points. The winding of the one or more continuous threads forms a thread pattern that imparts desired characteristics to components of the article of footwear. Thread lines of the thread pattern may be bonded together. In some embodiments, thread lines may be bonded with a bonding layer.",
-   "abstract_zh": "",
+   "abstract_zh": "鞋类制品和鞋类制品的制造方法，所述鞋类制品包括绕锚固点缠绕的一根或多根连续线。一条或多条连续线的缠绕形成了一种线迹图案，该线迹图案为鞋类制品部件赋予了期望的特性。线迹图案的线迹可粘合在一起。在一些实施例中，线迹可与粘合层粘合。",
    "url": "https://patents.google.com/patent/US20260392487A1/en",
    "brands": [
     "adidas"
@@ -2523,12 +2539,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Methods for producing three-dimensional objects",
-   "title_zh": "",
+   "title_zh": "生产三维物体的方法",
    "number": "US20260394132A1",
    "date": "2026-12-10",
    "applicant": "Carbon, Inc.",
    "abstract": "A method of forming a three-dimensional object is carried out by: (a) providing a carrier and an optically transparent member having a build surface, the carrier and the build surface defining a build region therebetween; (b) filling the build region with a polymerizable liquid, the polymerizable liquid comprising a mixture of: (i) a light polymerizable liquid first component, and (ii) a second solidifiable component that is different from the first component; (c) irradiating the build region with light through the optically transparent member to form a solid blocked polymer scaffold and advan",
-   "abstract_zh": "",
+   "abstract_zh": "通过以下方式实施一种形成三维物体的方法：（a）提供载体和具有造型表面的光学透明构件，载体和造型表面在其之间限定造型区域；（b）用可聚合液体填充造型区域，所述可聚合液体包含以下物质的混合物：（i）光聚合液体第一组分，和（ii）与第一组分不同的第二可固化组分。 第一组分；(c) 通过光学透明元件用光照射构建区域，以形成固体嵌段聚合物支架并推进",
    "url": "https://patents.google.com/patent/US20260394132A1/en",
    "brands": [
     "综合/其他"
@@ -2539,12 +2555,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Machine learning in an artificial pancreas",
-   "title_zh": "",
+   "title_zh": "人工胰腺中的机器学习",
    "number": "AU2026272558A1",
    "date": "2026-12-10",
    "applicant": "Dexcom, Inc.",
    "abstract": "MACHINE LEARNING IN AN ARTIFICIAL PANCREAS Machine learning in an artificial pancreas is described. An artificial pancreas system may include a wearable glucose monitoring device, an insulin delivery system, and a computing device. Broadly speaking, the wearable glucose monitoring device provides glucose measurements of a person continuously. The artificial pancreas algorithm, which may be implemented at the computing device, determines doses of insulin to deliver to the person based on a variety of aspects for the purpose of maintaining the person’s glucose within a target range, as indicated",
-   "abstract_zh": "",
+   "abstract_zh": "人工胰腺中的机器学习本文描述了人工胰腺中的机器学习。人工胰腺系统可包括可穿戴式血糖监测装置、胰岛素输送系统和计算装置。广义而言，可穿戴式血糖监测装置可连续提供一个人的血糖测量值。 人工胰腺算法可以在计算设备上实施，其根据各种因素确定向人输送的胰岛素剂量，以将人的血糖维持在所示的目标范围内。",
    "url": "https://patents.google.com/patent/AU2026272558A1/en",
    "brands": [
     "综合/其他"
@@ -2555,12 +2571,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Ankle replacement system and method",
-   "title_zh": "",
+   "title_zh": "踝关节置换系统和方法",
    "number": "US20260392819A1",
    "date": "2026-12-10",
    "applicant": "Wright Medical Technology, Inc.",
    "abstract": "Various surgical devices and methods are disclosed herein. Also disclosed is multi-component prosthesis, which can be used as an ankle prosthesis. One of the disclosed surgical alignment systems includes a guide arm, a ratchet arm frame configured to be coupled slidably to the guide arm, a ratchet arm configured to be coupled to the ratchet arm frame, and a sagittal sizing guide body configured to be coupled to the ratchet arm. The sagittal sizing guide body includes a first radiopaque object disposed at a first position and a second radiopaque object disposed at a second position that is spac",
-   "abstract_zh": "",
+   "abstract_zh": "本文公开了各种外科器械和方法。本发明还公开了一种多部件假体，其可用作踝关节假体。所公开的外科对齐系统之一包括导向臂、被配置为可滑动地联接至导向臂的棘爪臂框架、被配置为联接至棘爪臂框架的棘爪臂以及被配置为联接至棘爪臂的矢状测向导向体。 矢状定尺寸导板主体包括设置在第一位置的第一不透射线的物体和设置在与第一位置间隔开的第二位置的第二不透射线的物体。",
    "url": "https://patents.google.com/patent/US20260392819A1/en",
    "brands": [
     "综合/其他"
@@ -2571,12 +2587,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Interactions between an input device and an electronic device",
-   "title_zh": "",
+   "title_zh": "输入设备与电子设备之间的交互",
    "number": "US20260397070A1",
    "date": "2026-12-10",
    "applicant": "Apple Inc.",
    "abstract": "Some embodiments described in this disclosure are directed to displaying additional controls and/or information when an input device such as a stylus is hovering over a user interface displayed by an electronic device. Some embodiments described in this disclosure are directed to providing feedback about the pose of an input device relative to a surface. Some embodiments of the disclosure are directed to performing contextual actions in response to input provided from an input device. Some embodiments of the disclosure are directed to providing handwritten input for conversion into font-based ",
-   "abstract_zh": "",
+   "abstract_zh": "本公开中描述的一些实施例旨在当输入设备（例如手写笔）悬停在电子设备显示的用户界面上方时显示附加控件和/或信息。本公开中描述的一些实施例旨在提供有关输入设备相对于表面的姿态的反馈。 本公开的一些实施例旨在响应于从输入设备提供的输入来执行上下文操作。本公开的一些实施例旨在提供手写输入，以转换为基于字体的",
    "url": "https://patents.google.com/patent/US20260397070A1/en",
    "brands": [
     "综合/其他"
@@ -2587,12 +2603,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Pivotal bone anchor assembly with increased bone anchor angulation",
-   "title_zh": "",
+   "title_zh": "具有增大骨锚角度的枢转式骨锚组件",
    "number": "US20260392855A1",
    "date": "2026-12-10",
    "applicant": "Roger P. Jackson",
    "abstract": "A pivotal bone anchor assembly includes a receiver having a lower portion defining a cavity and upright arms extending upward from the lower portion with opposing internal surfaces extending between a front side face and a back side face. Each of the front side face and the back side face have parallel planar surfaces to define an open channel configured to receive an elongate rod, the open channel being in communication with the cavity. The lower portion includes an upward-facing planar support surface above a distal opening. The assembly also includes a retainer having an inner surface defin",
-   "abstract_zh": "",
+   "abstract_zh": "枢转式骨锚固件总成包括一个接收器，该接收器具有限定一个腔体的下部，以及从下部向上延伸的直立臂，其相对的内表面在正面和背面之间延伸。前侧面和后侧面各自具有平行的平面，以限定一个用于容纳细长杆的开口通道，该开口通道与腔体连通。 下部包括位于远端开口上方的朝上的平面支撑面。该组件还包括一个具有内表面的固定器，该内表面界定",
    "url": "https://patents.google.com/patent/US20260392855A1/en",
    "brands": [
     "综合/其他"
@@ -2603,12 +2619,12 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Method and apparatus for continuous composite three-dimensional printing",
-   "title_zh": "",
+   "title_zh": "连续复合三维打印的方法和装置",
    "number": "US20260394118A1",
    "date": "2026-12-10",
    "applicant": "Continuous Composites Inc.",
    "abstract": "A method and apparatus for the additive manufacturing of three-dimensional objects are disclosed. Two or more materials are extruded simultaneously as a composite, with at least one material in liquid form and at least one material in a solid continuous strand completely encased within the liquid material. A means of curing the liquid material after extrusion hardens the composite. A part is constructed using a series of extruded composite paths. The strand material within the composite contains specific chemical, mechanical, or electrical characteristics that instill the object with enhanced ",
-   "abstract_zh": "",
+   "abstract_zh": "本发明公开了一种用于增材制造三维物体的方法和装置。两种或两种以上材料同时被挤出形成复合材料，其中至少一种材料为液体形式，至少一种材料为固体连续条状，后者完全包覆在液体材料中。一种在挤出后固化液体材料的装置使复合材料硬化。使用一系列挤出复合材料路径来构建零件。 复合材料中的股线材料具有特定的化学、机械或电气特性，赋予物体增强的",
    "url": "https://patents.google.com/patent/US20260394118A1/en",
    "brands": [
     "综合/其他"
@@ -2619,7 +2635,7 @@
    "source": "Google Patents",
    "brand": "",
    "title": "Continuous analyte monitoring system with microneedle array",
-   "title_zh": "",
+   "title_zh": "带微针阵列的连续分析物监测系统",
    "number": "US20260392740A1",
    "date": "2026-12-10",
    "applicant": "Biolinq Incorporated",
@@ -2719,7 +2735,7 @@
    "number": "US20260393089A1",
    "date": "2026-12-10",
    "applicant": "Encora, Inc.",
-   "abstract": "",
+   "abstract": "A multimodal wearable band which uses mechanical vibrations to stimulate sensory neurons in the wrist or ankle in order to reduce the severity of tremors, rigidity, involuntary muscle contractions, and bradykinesia caused by neurological movement disorders and to free users from freezing induced by movement disorders. The device uses sensors to provide output used by a processing unit to determine the optimal stimulation pattern for each user and to determine when stimulation is necessary, and then uses one or more vibration motors to accordingly stimulate the user's neurological pathways to l",
    "abstract_zh": "",
    "url": "https://patents.google.com/patent/US20260393089A1/en",
    "brands": [
@@ -3090,22 +3106,6 @@
    "abstract": "",
    "abstract_zh": "",
    "url": "https://patents.google.com/patent/US20260387457A1/en",
-   "brands": [
-    "综合/其他"
-   ]
-  },
-  {
-   "type": "patent",
-   "source": "Google Patents",
-   "brand": "",
-   "title": "Connected injection devices with status sensing systems",
-   "title_zh": "",
-   "number": "US20260382839A1",
-   "date": "2026-12-03",
-   "applicant": "Eli Lilly And Company",
-   "abstract": "",
-   "abstract_zh": "",
-   "url": "https://patents.google.com/patent/US20260382839A1/en",
    "brands": [
     "综合/其他"
    ]
